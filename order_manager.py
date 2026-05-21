@@ -3,8 +3,10 @@ import math
 
 import globals
 import config
+from datetime import datetime
 
 from token_manager import TokenManager
+from trade_recorder import TradeRecorder
 
 
 class OrderManager:
@@ -13,6 +15,7 @@ class OrderManager:
 
         self.obj = smart_api_object
         self.token_manager = TokenManager()
+        self.trade_recorder = TradeRecorder()
 
     # ============================================
     # MAIN ORDER EXECUTION
@@ -66,6 +69,13 @@ class OrderManager:
         globals.current_position = "CALL"
 
         globals.entry_price = 0
+
+        self.trade_recorder.record_entry(
+            trade_type="CALL",
+            symbol=globals.call_symbol,
+            entry_price=0,
+            entry_time=datetime.now()
+        )
 
         # ============================================
         # PAPER TRADE
@@ -128,6 +138,13 @@ class OrderManager:
         globals.current_position = "PUT"
 
         globals.entry_price = 0
+
+        self.trade_recorder.record_entry(
+            trade_type="PUT",
+            symbol=globals.put_symbol,
+            entry_price=0,
+            entry_time=datetime.now()
+        )
 
         # ============================================
         # PAPER TRADE
@@ -199,6 +216,10 @@ class OrderManager:
             if not config.REAL_TRADE:
 
                 print("PAPER TRADE EXIT")
+                self.trade_recorder.record_exit(
+                    exit_price=0,
+                    exit_time=datetime.now()
+                )
 
                 globals.trade_active = False
 

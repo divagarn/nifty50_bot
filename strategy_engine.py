@@ -2,7 +2,7 @@ import time
 import traceback
 from datetime import datetime
 from order_manager import OrderManager
-
+import config
 import globals
 
 
@@ -115,7 +115,8 @@ class StrategyEngine:
 
             self.order_manager.token_manager.update_option_tokens()
 
-            self.order_manager.websocket_handler.subscribe_option_tokens()
+            if config.MODE == "LIVE":
+                self.order_manager.websocket_handler.subscribe_option_tokens()
 
             globals.atm_initialized = True
 

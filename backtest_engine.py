@@ -55,9 +55,9 @@ class BacktestEngine:
 
                 "interval": "ONE_MINUTE",
 
-                "fromdate": "2026-05-20 09:15",
+                "fromdate": f"{config.BACKTEST_DATE} 09:15",
 
-                "todate": "2026-05-20 15:30"
+                "todate": f"{config.BACKTEST_DATE} 15:30"
             }
 
             response = self.obj.getCandleData(
@@ -175,6 +175,9 @@ class BacktestEngine:
                 time.sleep(0.05)
 
             print("\nBACKTEST FINISHED")
+            self.strategy_engine.order_manager.trade_recorder.show_summary()
+
+            self.strategy_engine.order_manager.trade_recorder.export_csv()
 
         except Exception:
 
