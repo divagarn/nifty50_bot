@@ -41,6 +41,7 @@ class OrderManager:
             if signal == "BUY_CALL":
 
                 self.buy_call()
+                globals.current_signal = None
 
             # ============================================
             # BUY PUT
@@ -49,6 +50,7 @@ class OrderManager:
             elif signal == "BUY_PUT":
 
                 self.buy_put()
+                globals.current_signal = None
 
         except Exception:
 
@@ -68,12 +70,13 @@ class OrderManager:
 
         globals.current_position = "CALL"
 
-        globals.entry_price = 0
+        # globals.entry_price = 0
+        globals.entry_price = globals.entry_price
 
         self.trade_recorder.record_entry(
             trade_type="CALL",
             symbol=globals.call_symbol,
-            entry_price=0,
+            entry_price=globals.entry_price,
             entry_time=datetime.now()
         )
 
@@ -137,12 +140,13 @@ class OrderManager:
 
         globals.current_position = "PUT"
 
-        globals.entry_price = 0
+        # globals.entry_price = 0
+        globals.entry_price = globals.entry_price
 
         self.trade_recorder.record_entry(
             trade_type="PUT",
             symbol=globals.put_symbol,
-            entry_price=0,
+            entry_price=globals.entry_price,
             entry_time=datetime.now()
         )
 
@@ -217,13 +221,31 @@ class OrderManager:
 
                 print("PAPER TRADE EXIT")
                 self.trade_recorder.record_exit(
-                    exit_price=0,
+                    exit_price=globals.current_exit_price,
                     exit_time=datetime.now()
                 )
+                globals.trade_active = False
+
+                globals.current_position = None
+
+                globals.current_signal = None
+
+                globals.entry_price = None
+
+                globals.stoploss_price = None
+
+                globals.target_price = None
 
                 globals.trade_active = False
 
                 globals.current_position = None
+                globals.entry_price = 0
+
+                globals.stoploss_price = 0
+
+                globals.target_price = 0
+
+                globals.current_signal = None
 
                 return
 

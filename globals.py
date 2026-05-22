@@ -102,3 +102,10 @@ atm_initialized = False
 # ============================================
 
 total_trades = 0
+
+trade_active = False
+current_exit_price = 0
+
+stoploss_price = 0
+target_price = 0
+current_exit_price = 0

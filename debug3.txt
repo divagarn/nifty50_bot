@@ -1,0 +1,1902 @@
+TOKEN MASTER LOADED
+
+HISTORICAL DATA FETCHED
+
+================================
+ATM UPDATED
+CALL: NIFTY26MAY2623850CE
+CALL TOKEN: 72173
+PUT: NIFTY26MAY2623850PE
+PUT TOKEN: 72174
+================================
+
+
+BACKTEST STARTED
+
+
+REPLAY TIME: 2026-05-21 09:15:00+05:30
+
+INDEX
+{'Open': 23830.05, 'High': 23859.9, 'Low': 23817.6, 'Close': 23835.85}
+
+CALL
+{'Open': 162.0, 'High': 171.75, 'Low': 144.0, 'Close': 144.85}
+
+PUT
+{'Open': 269.4, 'High': 269.4, 'Low': 186.2, 'Close': 226.25}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 09:16:00+05:30
+
+REPLAY TIME: 2026-05-21 09:17:00+05:30
+
+REPLAY TIME: 2026-05-21 09:18:00+05:30
+
+REPLAY TIME: 2026-05-21 09:19:00+05:30
+
+REPLAY TIME: 2026-05-21 09:20:00+05:30
+
+INDEX
+{'Open': 23768.0, 'High': 23771.5, 'Low': 23752.05, 'Close': 23757.95}
+
+CALL
+{'Open': 145.0, 'High': 148.9, 'Low': 138.0, 'Close': 143.95}
+
+PUT
+{'Open': 225.85, 'High': 238.1, 'Low': 217.1, 'Close': 225.55}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 09:21:00+05:30
+
+REPLAY TIME: 2026-05-21 09:22:00+05:30
+
+REPLAY TIME: 2026-05-21 09:23:00+05:30
+
+REPLAY TIME: 2026-05-21 09:24:00+05:30
+
+REPLAY TIME: 2026-05-21 09:25:00+05:30
+
+INDEX
+{'Open': 23776.8, 'High': 23778.45, 'Low': 23766.3, 'Close': 23774.35}
+
+CALL
+{'Open': 143.75, 'High': 146.5, 'Low': 134.95, 'Close': 137.45}
+
+PUT
+{'Open': 225.6, 'High': 242.1, 'Low': 219.7, 'Close': 237.1}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:25:00+0530', tz='UTC+05:30'), 'entry_price': 23778.45, 'sl_price': 23859.9, 'target_price': 23615.55, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:15:00+0530', tz='UTC+05:30'), 'Open': 23830.05, 'High': 23859.9, 'Low': 23817.6, 'Close': 23835.85}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:20:00+0530', tz='UTC+05:30'), 'Open': 23768.0, 'High': 23771.5, 'Low': 23752.05, 'Close': 23757.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:25:00+0530', tz='UTC+05:30'), 'Open': 23776.8, 'High': 23778.45, 'Low': 23766.3, 'Close': 23774.35}}
+
+REPLAY TIME: 2026-05-21 09:26:00+05:30
+
+REPLAY TIME: 2026-05-21 09:27:00+05:30
+
+REPLAY TIME: 2026-05-21 09:28:00+05:30
+
+REPLAY TIME: 2026-05-21 09:29:00+05:30
+
+REPLAY TIME: 2026-05-21 09:30:00+05:30
+
+INDEX
+{'Open': 23760.15, 'High': 23774.25, 'Low': 23756.9, 'Close': 23772.15}
+
+CALL
+{'Open': 137.85, 'High': 144.6, 'Low': 125.95, 'Close': 132.75}
+
+PUT
+{'Open': 237.0, 'High': 259.15, 'Low': 224.25, 'Close': 248.85}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 09:31:00+05:30
+
+REPLAY TIME: 2026-05-21 09:32:00+05:30
+
+REPLAY TIME: 2026-05-21 09:33:00+05:30
+
+REPLAY TIME: 2026-05-21 09:34:00+05:30
+
+REPLAY TIME: 2026-05-21 09:35:00+05:30
+
+INDEX
+{'Open': 23740.4, 'High': 23741.95, 'Low': 23731.3, 'Close': 23735.9}
+
+CALL
+{'Open': 132.4, 'High': 142.15, 'Low': 130.0, 'Close': 140.3}
+
+PUT
+{'Open': 248.55, 'High': 254.2, 'Low': 226.0, 'Close': 230.95}
+
+ANALYZING MARKET...
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:25:00+0530', tz='UTC+05:30'), 'entry_price': 23778.45, 'sl_price': 23859.9, 'target_price': 23615.55, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:15:00+0530', tz='UTC+05:30'), 'Open': 23830.05, 'High': 23859.9, 'Low': 23817.6, 'Close': 23835.85}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:20:00+0530', tz='UTC+05:30'), 'Open': 23768.0, 'High': 23771.5, 'Low': 23752.05, 'Close': 23757.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:25:00+0530', tz='UTC+05:30'), 'Open': 23776.8, 'High': 23778.45, 'Low': 23766.3, 'Close': 23774.35}}
+
+REPLAY TIME: 2026-05-21 09:36:00+05:30
+
+REPLAY TIME: 2026-05-21 09:37:00+05:30
+
+REPLAY TIME: 2026-05-21 09:38:00+05:30
+
+REPLAY TIME: 2026-05-21 09:39:00+05:30
+
+REPLAY TIME: 2026-05-21 09:40:00+05:30
+
+INDEX
+{'Open': 23769.5, 'High': 23773.6, 'Low': 23764.6, 'Close': 23772.45}
+
+CALL
+{'Open': 140.35, 'High': 147.0, 'Low': 134.45, 'Close': 146.0}
+
+PUT
+{'Open': 230.55, 'High': 239.3, 'Low': 210.1, 'Close': 211.65}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 09:41:00+05:30
+
+REPLAY TIME: 2026-05-21 09:42:00+05:30
+
+REPLAY TIME: 2026-05-21 09:43:00+05:30
+
+REPLAY TIME: 2026-05-21 09:44:00+05:30
+
+REPLAY TIME: 2026-05-21 09:45:00+05:30
+
+INDEX
+{'Open': 23793.9, 'High': 23796.85, 'Low': 23787.85, 'Close': 23792.6}
+
+CALL
+{'Open': 146.0, 'High': 148.7, 'Low': 138.5, 'Close': 144.1}
+
+PUT
+{'Open': 212.2, 'High': 218.95, 'Low': 205.25, 'Close': 212.7}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'entry_price': 23787.85, 'sl_price': 23731.3, 'target_price': 23900.949999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 7, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:35:00+0530', tz='UTC+05:30'), 'Open': 23740.4, 'High': 23741.95, 'Low': 23731.3, 'Close': 23735.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 23769.5, 'High': 23773.6, 'Low': 23764.6, 'Close': 23772.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 23793.9, 'High': 23796.85, 'Low': 23787.85, 'Close': 23792.6}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'entry_price': 218.95, 'sl_price': 254.2, 'target_price': 148.45, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:35:00+0530', tz='UTC+05:30'), 'Open': 248.55, 'High': 254.2, 'Low': 226.0, 'Close': 230.95}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 230.55, 'High': 239.3, 'Low': 210.1, 'Close': 211.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 212.2, 'High': 218.95, 'Low': 205.25, 'Close': 212.7}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'entry_price': 218.95, 'sl_price': 254.2, 'target_price': 148.45, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:35:00+0530', tz='UTC+05:30'), 'Open': 248.55, 'High': 254.2, 'Low': 226.0, 'Close': 230.95}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 230.55, 'High': 239.3, 'Low': 210.1, 'Close': 211.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 212.2, 'High': 218.95, 'Low': 205.25, 'Close': 212.7}}
+
+REPLAY TIME: 2026-05-21 09:46:00+05:30
+
+REPLAY TIME: 2026-05-21 09:47:00+05:30
+
+REPLAY TIME: 2026-05-21 09:48:00+05:30
+
+REPLAY TIME: 2026-05-21 09:49:00+05:30
+
+REPLAY TIME: 2026-05-21 09:50:00+05:30
+
+INDEX
+{'Open': 23787.4, 'High': 23791.65, 'Low': 23781.75, 'Close': 23787.7}
+
+CALL
+{'Open': 143.75, 'High': 154.15, 'Low': 140.3, 'Close': 150.3}
+
+PUT
+{'Open': 212.25, 'High': 216.65, 'Low': 194.0, 'Close': 198.75}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:50:00+0530', tz='UTC+05:30'), 'entry_price': 23781.75, 'sl_price': 23764.6, 'target_price': 23816.050000000003, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 8, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 23769.5, 'High': 23773.6, 'Low': 23764.6, 'Close': 23772.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 23793.9, 'High': 23796.85, 'Low': 23787.85, 'Close': 23792.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:50:00+0530', tz='UTC+05:30'), 'Open': 23787.4, 'High': 23791.65, 'Low': 23781.75, 'Close': 23787.7}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'entry_price': 23787.85, 'sl_price': 23731.3, 'target_price': 23900.949999999997, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 7, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:35:00+0530', tz='UTC+05:30'), 'Open': 23740.4, 'High': 23741.95, 'Low': 23731.3, 'Close': 23735.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 23769.5, 'High': 23773.6, 'Low': 23764.6, 'Close': 23772.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 23793.9, 'High': 23796.85, 'Low': 23787.85, 'Close': 23792.6}}
+
+REPLAY TIME: 2026-05-21 09:51:00+05:30
+
+REPLAY TIME: 2026-05-21 09:52:00+05:30
+
+REPLAY TIME: 2026-05-21 09:53:00+05:30
+
+REPLAY TIME: 2026-05-21 09:54:00+05:30
+
+REPLAY TIME: 2026-05-21 09:55:00+05:30
+
+INDEX
+{'Open': 23808.25, 'High': 23810.3, 'Low': 23805.25, 'Close': 23805.5}
+
+CALL
+{'Open': 150.2, 'High': 153.0, 'Low': 133.3, 'Close': 133.65}
+
+PUT
+{'Open': 199.5, 'High': 224.9, 'Low': 195.6, 'Close': 223.6}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 09:56:00+05:30
+
+REPLAY TIME: 2026-05-21 09:57:00+05:30
+
+REPLAY TIME: 2026-05-21 09:58:00+05:30
+
+REPLAY TIME: 2026-05-21 09:59:00+05:30
+
+REPLAY TIME: 2026-05-21 10:00:00+05:30
+
+INDEX
+{'Open': 23769.55, 'High': 23776.2, 'Low': 23768.3, 'Close': 23775.25}
+
+CALL
+{'Open': 133.55, 'High': 142.8, 'Low': 132.7, 'Close': 139.8}
+
+PUT
+{'Open': 223.8, 'High': 225.65, 'Low': 207.85, 'Close': 212.85}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 09:50:00+0530', tz='UTC+05:30'), 'entry_price': 23781.75, 'sl_price': 23764.6, 'target_price': 23816.050000000003, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 8, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:40:00+0530', tz='UTC+05:30'), 'Open': 23769.5, 'High': 23773.6, 'Low': 23764.6, 'Close': 23772.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 09:45:00+0530', tz='UTC+05:30'), 'Open': 23793.9, 'High': 23796.85, 'Low': 23787.85, 'Close': 23792.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 09:50:00+0530', tz='UTC+05:30'), 'Open': 23787.4, 'High': 23791.65, 'Low': 23781.75, 'Close': 23787.7}}
+
+REPLAY TIME: 2026-05-21 10:01:00+05:30
+
+REPLAY TIME: 2026-05-21 10:02:00+05:30
+
+REPLAY TIME: 2026-05-21 10:03:00+05:30
+
+REPLAY TIME: 2026-05-21 10:04:00+05:30
+
+REPLAY TIME: 2026-05-21 10:05:00+05:30
+
+INDEX
+{'Open': 23782.95, 'High': 23785.65, 'Low': 23778.6, 'Close': 23778.65}
+
+CALL
+{'Open': 140.1, 'High': 141.7, 'Low': 126.45, 'Close': 133.75}
+
+PUT
+{'Open': 212.6, 'High': 234.8, 'Low': 209.5, 'Close': 222.15}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:05:00+0530', tz='UTC+05:30'), 'entry_price': 23785.65, 'sl_price': 23810.3, 'target_price': 23736.350000000006, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:55:00+0530', tz='UTC+05:30'), 'Open': 23808.25, 'High': 23810.3, 'Low': 23805.25, 'Close': 23805.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:00:00+0530', tz='UTC+05:30'), 'Open': 23769.55, 'High': 23776.2, 'Low': 23768.3, 'Close': 23775.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:05:00+0530', tz='UTC+05:30'), 'Open': 23782.95, 'High': 23785.65, 'Low': 23778.6, 'Close': 23778.65}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:05:00+0530', tz='UTC+05:30'), 'entry_price': 23785.65, 'sl_price': 23810.3, 'target_price': 23736.350000000006, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 09:55:00+0530', tz='UTC+05:30'), 'Open': 23808.25, 'High': 23810.3, 'Low': 23805.25, 'Close': 23805.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:00:00+0530', tz='UTC+05:30'), 'Open': 23769.55, 'High': 23776.2, 'Low': 23768.3, 'Close': 23775.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:05:00+0530', tz='UTC+05:30'), 'Open': 23782.95, 'High': 23785.65, 'Low': 23778.6, 'Close': 23778.65}}
+
+REPLAY TIME: 2026-05-21 10:06:00+05:30
+
+REPLAY TIME: 2026-05-21 10:07:00+05:30
+
+REPLAY TIME: 2026-05-21 10:08:00+05:30
+
+REPLAY TIME: 2026-05-21 10:09:00+05:30
+
+REPLAY TIME: 2026-05-21 10:10:00+05:30
+
+INDEX
+{'Open': 23766.55, 'High': 23771.15, 'Low': 23760.65, 'Close': 23762.5}
+
+CALL
+{'Open': 133.65, 'High': 136.0, 'Low': 129.7, 'Close': 133.65}
+
+PUT
+{'Open': 221.4, 'High': 229.0, 'Low': 217.35, 'Close': 221.1}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 10:11:00+05:30
+
+REPLAY TIME: 2026-05-21 10:12:00+05:30
+
+REPLAY TIME: 2026-05-21 10:13:00+05:30
+
+REPLAY TIME: 2026-05-21 10:14:00+05:30
+
+REPLAY TIME: 2026-05-21 10:15:00+05:30
+
+INDEX
+{'Open': 23768.2, 'High': 23779.95, 'Low': 23767.45, 'Close': 23778.65}
+
+CALL
+{'Open': 133.35, 'High': 139.0, 'Low': 132.85, 'Close': 135.85}
+
+PUT
+{'Open': 221.3, 'High': 221.55, 'Low': 210.25, 'Close': 215.5}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 10:16:00+05:30
+
+REPLAY TIME: 2026-05-21 10:17:00+05:30
+
+REPLAY TIME: 2026-05-21 10:18:00+05:30
+
+REPLAY TIME: 2026-05-21 10:19:00+05:30
+
+REPLAY TIME: 2026-05-21 10:20:00+05:30
+
+INDEX
+{'Open': 23777.7, 'High': 23783.0, 'Low': 23772.35, 'Close': 23775.85}
+
+CALL
+{'Open': 136.0, 'High': 138.5, 'Low': 130.0, 'Close': 130.65}
+
+PUT
+{'Open': 215.85, 'High': 222.45, 'Low': 207.85, 'Close': 221.5}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:20:00+0530', tz='UTC+05:30'), 'entry_price': 23772.35, 'sl_price': 23760.65, 'target_price': 23795.749999999993, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 14, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:10:00+0530', tz='UTC+05:30'), 'Open': 23766.55, 'High': 23771.15, 'Low': 23760.65, 'Close': 23762.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:15:00+0530', tz='UTC+05:30'), 'Open': 23768.2, 'High': 23779.95, 'Low': 23767.45, 'Close': 23778.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:20:00+0530', tz='UTC+05:30'), 'Open': 23777.7, 'High': 23783.0, 'Low': 23772.35, 'Close': 23775.85}}
+
+REPLAY TIME: 2026-05-21 10:21:00+05:30
+
+REPLAY TIME: 2026-05-21 10:22:00+05:30
+
+REPLAY TIME: 2026-05-21 10:23:00+05:30
+
+REPLAY TIME: 2026-05-21 10:24:00+05:30
+
+REPLAY TIME: 2026-05-21 10:25:00+05:30
+
+INDEX
+{'Open': 23771.75, 'High': 23772.55, 'Low': 23765.35, 'Close': 23769.85}
+
+CALL
+{'Open': 130.5, 'High': 140.4, 'Low': 128.75, 'Close': 136.5}
+
+PUT
+{'Open': 221.15, 'High': 224.7, 'Low': 203.1, 'Close': 210.75}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:20:00+0530', tz='UTC+05:30'), 'entry_price': 23772.35, 'sl_price': 23760.65, 'target_price': 23795.749999999993, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 14, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:10:00+0530', tz='UTC+05:30'), 'Open': 23766.55, 'High': 23771.15, 'Low': 23760.65, 'Close': 23762.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:15:00+0530', tz='UTC+05:30'), 'Open': 23768.2, 'High': 23779.95, 'Low': 23767.45, 'Close': 23778.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:20:00+0530', tz='UTC+05:30'), 'Open': 23777.7, 'High': 23783.0, 'Low': 23772.35, 'Close': 23775.85}}
+
+REPLAY TIME: 2026-05-21 10:26:00+05:30
+
+REPLAY TIME: 2026-05-21 10:27:00+05:30
+
+REPLAY TIME: 2026-05-21 10:28:00+05:30
+
+REPLAY TIME: 2026-05-21 10:29:00+05:30
+
+REPLAY TIME: 2026-05-21 10:30:00+05:30
+
+INDEX
+{'Open': 23781.75, 'High': 23783.0, 'Low': 23776.1, 'Close': 23781.8}
+
+CALL
+{'Open': 136.2, 'High': 137.2, 'Low': 126.6, 'Close': 127.05}
+
+PUT
+{'Open': 210.55, 'High': 228.45, 'Low': 209.0, 'Close': 227.55}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 10:31:00+05:30
+
+REPLAY TIME: 2026-05-21 10:32:00+05:30
+
+REPLAY TIME: 2026-05-21 10:33:00+05:30
+
+REPLAY TIME: 2026-05-21 10:34:00+05:30
+
+REPLAY TIME: 2026-05-21 10:35:00+05:30
+
+INDEX
+{'Open': 23762.45, 'High': 23766.0, 'Low': 23758.8, 'Close': 23760.95}
+
+CALL
+{'Open': 127.25, 'High': 129.95, 'Low': 114.15, 'Close': 116.3}
+
+PUT
+{'Open': 228.3, 'High': 252.0, 'Low': 222.6, 'Close': 246.55}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 10:36:00+05:30
+
+REPLAY TIME: 2026-05-21 10:37:00+05:30
+
+REPLAY TIME: 2026-05-21 10:38:00+05:30
+
+REPLAY TIME: 2026-05-21 10:39:00+05:30
+
+REPLAY TIME: 2026-05-21 10:40:00+05:30
+
+INDEX
+{'Open': 23738.0, 'High': 23739.2, 'Low': 23734.25, 'Close': 23738.5}
+
+CALL
+{'Open': 116.25, 'High': 129.0, 'Low': 115.1, 'Close': 129.0}
+
+PUT
+{'Open': 246.2, 'High': 249.0, 'Low': 219.35, 'Close': 219.8}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'entry_price': 23739.2, 'sl_price': 23783.0, 'target_price': 23651.600000000002, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:30:00+0530', tz='UTC+05:30'), 'Open': 23781.75, 'High': 23783.0, 'Low': 23776.1, 'Close': 23781.8}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:35:00+0530', tz='UTC+05:30'), 'Open': 23762.45, 'High': 23766.0, 'Low': 23758.8, 'Close': 23760.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'Open': 23738.0, 'High': 23739.2, 'Low': 23734.25, 'Close': 23738.5}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'entry_price': 23739.2, 'sl_price': 23783.0, 'target_price': 23651.600000000002, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:30:00+0530', tz='UTC+05:30'), 'Open': 23781.75, 'High': 23783.0, 'Low': 23776.1, 'Close': 23781.8}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:35:00+0530', tz='UTC+05:30'), 'Open': 23762.45, 'High': 23766.0, 'Low': 23758.8, 'Close': 23760.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'Open': 23738.0, 'High': 23739.2, 'Low': 23734.25, 'Close': 23738.5}}
+
+REPLAY TIME: 2026-05-21 10:41:00+05:30
+
+REPLAY TIME: 2026-05-21 10:42:00+05:30
+
+REPLAY TIME: 2026-05-21 10:43:00+05:30
+
+REPLAY TIME: 2026-05-21 10:44:00+05:30
+
+REPLAY TIME: 2026-05-21 10:45:00+05:30
+
+INDEX
+{'Open': 23765.75, 'High': 23771.4, 'Low': 23765.35, 'Close': 23770.4}
+
+CALL
+{'Open': 128.55, 'High': 132.3, 'Low': 119.8, 'Close': 120.35}
+
+PUT
+{'Open': 220.2, 'High': 235.9, 'Low': 214.0, 'Close': 234.5}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 10:46:00+05:30
+
+REPLAY TIME: 2026-05-21 10:47:00+05:30
+
+REPLAY TIME: 2026-05-21 10:48:00+05:30
+
+REPLAY TIME: 2026-05-21 10:49:00+05:30
+
+REPLAY TIME: 2026-05-21 10:50:00+05:30
+
+INDEX
+{'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}
+
+CALL
+{'Open': 120.4, 'High': 125.9, 'Low': 115.0, 'Close': 120.95}
+
+PUT
+{'Open': 235.1, 'High': 250.0, 'Low': 227.55, 'Close': 235.15}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'entry_price': 23746.4, 'sl_price': 23734.25, 'target_price': 23770.700000000004, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 20, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'Open': 23738.0, 'High': 23739.2, 'Low': 23734.25, 'Close': 23738.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:45:00+0530', tz='UTC+05:30'), 'Open': 23765.75, 'High': 23771.4, 'Low': 23765.35, 'Close': 23770.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}}
+
+REPLAY TIME: 2026-05-21 10:51:00+05:30
+
+REPLAY TIME: 2026-05-21 10:52:00+05:30
+
+REPLAY TIME: 2026-05-21 10:53:00+05:30
+
+REPLAY TIME: 2026-05-21 10:54:00+05:30
+
+REPLAY TIME: 2026-05-21 10:55:00+05:30
+
+INDEX
+{'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}
+
+CALL
+{'Open': 121.0, 'High': 121.95, 'Low': 109.9, 'Close': 111.45}
+
+PUT
+{'Open': 234.95, 'High': 259.1, 'Low': 233.2, 'Close': 252.75}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'entry_price': 23750.9, 'sl_price': 23771.4, 'target_price': 23709.9, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:45:00+0530', tz='UTC+05:30'), 'Open': 23765.75, 'High': 23771.4, 'Low': 23765.35, 'Close': 23770.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'entry_price': 23746.4, 'sl_price': 23734.25, 'target_price': 23770.700000000004, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 20, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:40:00+0530', tz='UTC+05:30'), 'Open': 23738.0, 'High': 23739.2, 'Low': 23734.25, 'Close': 23738.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:45:00+0530', tz='UTC+05:30'), 'Open': 23765.75, 'High': 23771.4, 'Low': 23765.35, 'Close': 23770.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'entry_price': 23750.9, 'sl_price': 23771.4, 'target_price': 23709.9, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:45:00+0530', tz='UTC+05:30'), 'Open': 23765.75, 'High': 23771.4, 'Low': 23765.35, 'Close': 23770.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}}
+
+REPLAY TIME: 2026-05-21 10:56:00+05:30
+
+REPLAY TIME: 2026-05-21 10:57:00+05:30
+
+REPLAY TIME: 2026-05-21 10:58:00+05:30
+
+REPLAY TIME: 2026-05-21 10:59:00+05:30
+
+REPLAY TIME: 2026-05-21 11:00:00+05:30
+
+INDEX
+{'Open': 23726.15, 'High': 23726.15, 'Low': 23706.9, 'Close': 23711.05}
+
+CALL
+{'Open': 111.7, 'High': 111.7, 'Low': 105.05, 'Close': 107.55}
+
+PUT
+{'Open': 252.5, 'High': 267.4, 'Low': 252.15, 'Close': 260.6}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 23726.15, 'sl_price': 23753.05, 'target_price': 23672.350000000006, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 23726.15, 'High': 23726.15, 'Low': 23706.9, 'Close': 23711.05}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 111.7, 'sl_price': 125.9, 'target_price': 83.3, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 120.4, 'High': 125.9, 'Low': 115.0, 'Close': 120.95}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 121.0, 'High': 121.95, 'Low': 109.9, 'Close': 111.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 111.7, 'High': 111.7, 'Low': 105.05, 'Close': 107.55}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 252.15, 'sl_price': 227.55, 'target_price': 301.35, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 22, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 235.1, 'High': 250.0, 'Low': 227.55, 'Close': 235.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 234.95, 'High': 259.1, 'Low': 233.2, 'Close': 252.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 252.5, 'High': 267.4, 'Low': 252.15, 'Close': 260.6}}
+
+PUT FVG SETUP CREATED
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 23726.15, 'sl_price': 23753.05, 'target_price': 23672.350000000006, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 23750.55, 'High': 23753.05, 'Low': 23746.4, 'Close': 23749.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 23726.15, 'High': 23726.15, 'Low': 23706.9, 'Close': 23711.05}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 111.7, 'sl_price': 125.9, 'target_price': 83.3, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 120.4, 'High': 125.9, 'Low': 115.0, 'Close': 120.95}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 121.0, 'High': 121.95, 'Low': 109.9, 'Close': 111.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 111.7, 'High': 111.7, 'Low': 105.05, 'Close': 107.55}}
+
+REPLAY TIME: 2026-05-21 11:01:00+05:30
+
+REPLAY TIME: 2026-05-21 11:02:00+05:30
+
+REPLAY TIME: 2026-05-21 11:03:00+05:30
+
+REPLAY TIME: 2026-05-21 11:04:00+05:30
+
+REPLAY TIME: 2026-05-21 11:05:00+05:30
+
+INDEX
+{'Open': 23715.2, 'High': 23717.65, 'Low': 23707.45, 'Close': 23710.65}
+
+CALL
+{'Open': 107.9, 'High': 109.65, 'Low': 104.45, 'Close': 108.3}
+
+PUT
+{'Open': 259.95, 'High': 270.0, 'Low': 255.0, 'Close': 258.1}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'entry_price': 23717.65, 'sl_price': 23750.9, 'target_price': 23651.15, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 23726.15, 'High': 23726.15, 'Low': 23706.9, 'Close': 23711.05}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 23715.2, 'High': 23717.65, 'Low': 23707.45, 'Close': 23710.65}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'entry_price': 109.65, 'sl_price': 121.95, 'target_price': 85.05000000000001, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 121.0, 'High': 121.95, 'Low': 109.9, 'Close': 111.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 111.7, 'High': 111.7, 'Low': 105.05, 'Close': 107.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 107.9, 'High': 109.65, 'Low': 104.45, 'Close': 108.3}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'entry_price': 23717.65, 'sl_price': 23750.9, 'target_price': 23651.15, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 23750.9, 'High': 23750.9, 'Low': 23731.3, 'Close': 23734.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 23726.15, 'High': 23726.15, 'Low': 23706.9, 'Close': 23711.05}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 23715.2, 'High': 23717.65, 'Low': 23707.45, 'Close': 23710.65}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'entry_price': 109.65, 'sl_price': 121.95, 'target_price': 85.05000000000001, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 121.0, 'High': 121.95, 'Low': 109.9, 'Close': 111.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 111.7, 'High': 111.7, 'Low': 105.05, 'Close': 107.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 107.9, 'High': 109.65, 'Low': 104.45, 'Close': 108.3}}
+
+REPLAY TIME: 2026-05-21 11:06:00+05:30
+
+REPLAY TIME: 2026-05-21 11:07:00+05:30
+
+REPLAY TIME: 2026-05-21 11:08:00+05:30
+
+REPLAY TIME: 2026-05-21 11:09:00+05:30
+
+REPLAY TIME: 2026-05-21 11:10:00+05:30
+
+INDEX
+{'Open': 23718.9, 'High': 23718.9, 'Low': 23710.6, 'Close': 23712.9}
+
+CALL
+{'Open': 108.65, 'High': 110.6, 'Low': 101.35, 'Close': 102.0}
+
+PUT
+{'Open': 258.0, 'High': 275.0, 'Low': 254.0, 'Close': 272.5}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 11:11:00+05:30
+
+REPLAY TIME: 2026-05-21 11:12:00+05:30
+
+REPLAY TIME: 2026-05-21 11:13:00+05:30
+
+REPLAY TIME: 2026-05-21 11:14:00+05:30
+
+REPLAY TIME: 2026-05-21 11:15:00+05:30
+
+INDEX
+{'Open': 23698.2, 'High': 23698.2, 'Low': 23686.9, 'Close': 23687.2}
+
+CALL
+{'Open': 101.95, 'High': 102.95, 'Low': 88.3, 'Close': 96.85}
+
+PUT
+{'Open': 273.0, 'High': 324.0, 'Low': 270.2, 'Close': 290.65}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'entry_price': 102.95, 'sl_price': 109.65, 'target_price': 89.55, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 107.9, 'High': 109.65, 'Low': 104.45, 'Close': 108.3}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 108.65, 'High': 110.6, 'Low': 101.35, 'Close': 102.0}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 101.95, 'High': 102.95, 'Low': 88.3, 'Close': 96.85}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'entry_price': 270.2, 'sl_price': 255.0, 'target_price': 300.59999999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 25, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 259.95, 'High': 270.0, 'Low': 255.0, 'Close': 258.1}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 258.0, 'High': 275.0, 'Low': 254.0, 'Close': 272.5}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 273.0, 'High': 324.0, 'Low': 270.2, 'Close': 290.65}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'entry_price': 102.95, 'sl_price': 109.65, 'target_price': 89.55, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 107.9, 'High': 109.65, 'Low': 104.45, 'Close': 108.3}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 108.65, 'High': 110.6, 'Low': 101.35, 'Close': 102.0}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 101.95, 'High': 102.95, 'Low': 88.3, 'Close': 96.85}}
+
+REPLAY TIME: 2026-05-21 11:16:00+05:30
+
+REPLAY TIME: 2026-05-21 11:17:00+05:30
+
+REPLAY TIME: 2026-05-21 11:18:00+05:30
+
+REPLAY TIME: 2026-05-21 11:19:00+05:30
+
+REPLAY TIME: 2026-05-21 11:20:00+05:30
+
+INDEX
+{'Open': 23679.35, 'High': 23687.25, 'Low': 23675.6, 'Close': 23685.4}
+
+CALL
+{'Open': 96.7, 'High': 108.4, 'Low': 95.9, 'Close': 107.45}
+
+PUT
+{'Open': 292.3, 'High': 295.65, 'Low': 261.1, 'Close': 263.25}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'entry_price': 23687.25, 'sl_price': 23718.9, 'target_price': 23623.949999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 23718.9, 'High': 23718.9, 'Low': 23710.6, 'Close': 23712.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 23698.2, 'High': 23698.2, 'Low': 23686.9, 'Close': 23687.2}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 23679.35, 'High': 23687.25, 'Low': 23675.6, 'Close': 23685.4}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'entry_price': 23687.25, 'sl_price': 23718.9, 'target_price': 23623.949999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 23718.9, 'High': 23718.9, 'Low': 23710.6, 'Close': 23712.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 23698.2, 'High': 23698.2, 'Low': 23686.9, 'Close': 23687.2}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 23679.35, 'High': 23687.25, 'Low': 23675.6, 'Close': 23685.4}}
+
+REPLAY TIME: 2026-05-21 11:21:00+05:30
+
+REPLAY TIME: 2026-05-21 11:22:00+05:30
+
+REPLAY TIME: 2026-05-21 11:23:00+05:30
+
+REPLAY TIME: 2026-05-21 11:24:00+05:30
+
+REPLAY TIME: 2026-05-21 11:25:00+05:30
+
+INDEX
+{'Open': 23715.45, 'High': 23718.15, 'Low': 23706.75, 'Close': 23717.3}
+
+CALL
+{'Open': 107.55, 'High': 121.1, 'Low': 105.5, 'Close': 118.4}
+
+PUT
+{'Open': 262.7, 'High': 267.55, 'Low': 235.8, 'Close': 241.25}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'entry_price': 105.5, 'sl_price': 88.3, 'target_price': 139.9, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 27, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 101.95, 'High': 102.95, 'Low': 88.3, 'Close': 96.85}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 96.7, 'High': 108.4, 'Low': 95.9, 'Close': 107.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 107.55, 'High': 121.1, 'Low': 105.5, 'Close': 118.4}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'entry_price': 267.55, 'sl_price': 324.0, 'target_price': 154.65000000000003, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 273.0, 'High': 324.0, 'Low': 270.2, 'Close': 290.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 292.3, 'High': 295.65, 'Low': 261.1, 'Close': 263.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 262.7, 'High': 267.55, 'Low': 235.8, 'Close': 241.25}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'entry_price': 252.15, 'sl_price': 227.55, 'target_price': 301.35, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 22, 'candle_1': {'DateTime': Timestamp('2026-05-21 10:50:00+0530', tz='UTC+05:30'), 'Open': 235.1, 'High': 250.0, 'Low': 227.55, 'Close': 235.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 10:55:00+0530', tz='UTC+05:30'), 'Open': 234.95, 'High': 259.1, 'Low': 233.2, 'Close': 252.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:00:00+0530', tz='UTC+05:30'), 'Open': 252.5, 'High': 267.4, 'Low': 252.15, 'Close': 260.6}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'entry_price': 267.55, 'sl_price': 324.0, 'target_price': 154.65000000000003, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 273.0, 'High': 324.0, 'Low': 270.2, 'Close': 290.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 292.3, 'High': 295.65, 'Low': 261.1, 'Close': 263.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 262.7, 'High': 267.55, 'Low': 235.8, 'Close': 241.25}}
+
+REPLAY TIME: 2026-05-21 11:26:00+05:30
+
+REPLAY TIME: 2026-05-21 11:27:00+05:30
+
+REPLAY TIME: 2026-05-21 11:28:00+05:30
+
+REPLAY TIME: 2026-05-21 11:29:00+05:30
+
+REPLAY TIME: 2026-05-21 11:30:00+05:30
+
+INDEX
+{'Open': 23744.2, 'High': 23744.4, 'Low': 23726.55, 'Close': 23734.75}
+
+CALL
+{'Open': 118.65, 'High': 118.65, 'Low': 109.55, 'Close': 113.6}
+
+PUT
+{'Open': 241.0, 'High': 254.35, 'Low': 239.2, 'Close': 244.2}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 23726.55, 'sl_price': 23675.6, 'target_price': 23828.45, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 28, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 23679.35, 'High': 23687.25, 'Low': 23675.6, 'Close': 23685.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 23715.45, 'High': 23718.15, 'Low': 23706.75, 'Close': 23717.3}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 23744.2, 'High': 23744.4, 'Low': 23726.55, 'Close': 23734.75}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 109.55, 'sl_price': 95.9, 'target_price': 136.84999999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 28, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 96.7, 'High': 108.4, 'Low': 95.9, 'Close': 107.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 107.55, 'High': 121.1, 'Low': 105.5, 'Close': 118.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 118.65, 'High': 118.65, 'Low': 109.55, 'Close': 113.6}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 254.35, 'sl_price': 295.65, 'target_price': 171.75000000000003, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 292.3, 'High': 295.65, 'Low': 261.1, 'Close': 263.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 262.7, 'High': 267.55, 'Low': 235.8, 'Close': 241.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 241.0, 'High': 254.35, 'Low': 239.2, 'Close': 244.2}}
+
+CALL FVG SETUP CREATED
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 254.35, 'sl_price': 295.65, 'target_price': 171.75000000000003, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 292.3, 'High': 295.65, 'Low': 261.1, 'Close': 263.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 262.7, 'High': 267.55, 'Low': 235.8, 'Close': 241.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 241.0, 'High': 254.35, 'Low': 239.2, 'Close': 244.2}}
+
+REPLAY TIME: 2026-05-21 11:31:00+05:30
+
+REPLAY TIME: 2026-05-21 11:32:00+05:30
+
+REPLAY TIME: 2026-05-21 11:33:00+05:30
+
+REPLAY TIME: 2026-05-21 11:34:00+05:30
+
+REPLAY TIME: 2026-05-21 11:35:00+05:30
+
+INDEX
+{'Open': 23736.25, 'High': 23737.1, 'Low': 23730.55, 'Close': 23731.0}
+
+CALL
+{'Open': 113.7, 'High': 115.7, 'Low': 110.0, 'Close': 111.15}
+
+PUT
+{'Open': 244.05, 'High': 249.95, 'Low': 238.9, 'Close': 247.85}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:35:00+0530', tz='UTC+05:30'), 'entry_price': 23730.55, 'sl_price': 23706.75, 'target_price': 23778.149999999998, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 29, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 23715.45, 'High': 23718.15, 'Low': 23706.75, 'Close': 23717.3}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 23744.2, 'High': 23744.4, 'Low': 23726.55, 'Close': 23734.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:35:00+0530', tz='UTC+05:30'), 'Open': 23736.25, 'High': 23737.1, 'Low': 23730.55, 'Close': 23731.0}}
+
+REPLAY TIME: 2026-05-21 11:36:00+05:30
+
+REPLAY TIME: 2026-05-21 11:37:00+05:30
+
+REPLAY TIME: 2026-05-21 11:38:00+05:30
+
+REPLAY TIME: 2026-05-21 11:39:00+05:30
+
+REPLAY TIME: 2026-05-21 11:40:00+05:30
+
+INDEX
+{'Open': 23732.4, 'High': 23733.95, 'Low': 23726.65, 'Close': 23727.45}
+
+CALL
+{'Open': 111.5, 'High': 113.45, 'Low': 106.2, 'Close': 111.65}
+
+PUT
+{'Open': 247.55, 'High': 257.1, 'Low': 242.2, 'Close': 246.05}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:35:00+0530', tz='UTC+05:30'), 'entry_price': 23730.55, 'sl_price': 23706.75, 'target_price': 23778.149999999998, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 29, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 23715.45, 'High': 23718.15, 'Low': 23706.75, 'Close': 23717.3}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 23744.2, 'High': 23744.4, 'Low': 23726.55, 'Close': 23734.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:35:00+0530', tz='UTC+05:30'), 'Open': 23736.25, 'High': 23737.1, 'Low': 23730.55, 'Close': 23731.0}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'entry_price': 270.2, 'sl_price': 255.0, 'target_price': 300.59999999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 25, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:05:00+0530', tz='UTC+05:30'), 'Open': 259.95, 'High': 270.0, 'Low': 255.0, 'Close': 258.1}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:10:00+0530', tz='UTC+05:30'), 'Open': 258.0, 'High': 275.0, 'Low': 254.0, 'Close': 272.5}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 273.0, 'High': 324.0, 'Low': 270.2, 'Close': 290.65}}
+
+REPLAY TIME: 2026-05-21 11:41:00+05:30
+
+REPLAY TIME: 2026-05-21 11:42:00+05:30
+
+REPLAY TIME: 2026-05-21 11:43:00+05:30
+
+REPLAY TIME: 2026-05-21 11:44:00+05:30
+
+REPLAY TIME: 2026-05-21 11:45:00+05:30
+
+INDEX
+{'Open': 23731.65, 'High': 23734.65, 'Low': 23729.4, 'Close': 23731.6}
+
+CALL
+{'Open': 111.5, 'High': 112.9, 'Low': 103.85, 'Close': 107.55}
+
+PUT
+{'Open': 246.65, 'High': 259.5, 'Low': 242.0, 'Close': 252.3}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 11:46:00+05:30
+
+REPLAY TIME: 2026-05-21 11:47:00+05:30
+
+REPLAY TIME: 2026-05-21 11:48:00+05:30
+
+REPLAY TIME: 2026-05-21 11:49:00+05:30
+
+REPLAY TIME: 2026-05-21 11:50:00+05:30
+
+INDEX
+{'Open': 23724.1, 'High': 23726.15, 'Low': 23721.25, 'Close': 23724.75}
+
+CALL
+{'Open': 107.7, 'High': 118.65, 'Low': 105.65, 'Close': 107.25}
+
+PUT
+{'Open': 252.4, 'High': 256.95, 'Low': 232.0, 'Close': 249.35}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 23726.55, 'sl_price': 23675.6, 'target_price': 23828.45, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 28, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 23679.35, 'High': 23687.25, 'Low': 23675.6, 'Close': 23685.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 23715.45, 'High': 23718.15, 'Low': 23706.75, 'Close': 23717.3}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 23744.2, 'High': 23744.4, 'Low': 23726.55, 'Close': 23734.75}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'entry_price': 105.5, 'sl_price': 88.3, 'target_price': 139.9, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 27, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:15:00+0530', tz='UTC+05:30'), 'Open': 101.95, 'High': 102.95, 'Low': 88.3, 'Close': 96.85}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 96.7, 'High': 108.4, 'Low': 95.9, 'Close': 107.45}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 107.55, 'High': 121.1, 'Low': 105.5, 'Close': 118.4}}
+
+REPLAY TIME: 2026-05-21 11:51:00+05:30
+
+REPLAY TIME: 2026-05-21 11:52:00+05:30
+
+REPLAY TIME: 2026-05-21 11:53:00+05:30
+
+REPLAY TIME: 2026-05-21 11:54:00+05:30
+
+REPLAY TIME: 2026-05-21 11:55:00+05:30
+
+INDEX
+{'Open': 23727.4, 'High': 23732.25, 'Low': 23718.2, 'Close': 23719.0}
+
+CALL
+{'Open': 107.0, 'High': 110.7, 'Low': 102.4, 'Close': 106.45}
+
+PUT
+{'Open': 251.5, 'High': 263.2, 'Low': 244.6, 'Close': 256.0}
+
+ANALYZING MARKET...
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'entry_price': 109.55, 'sl_price': 95.9, 'target_price': 136.84999999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 28, 'candle_1': {'DateTime': Timestamp('2026-05-21 11:20:00+0530', tz='UTC+05:30'), 'Open': 96.7, 'High': 108.4, 'Low': 95.9, 'Close': 107.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 11:25:00+0530', tz='UTC+05:30'), 'Open': 107.55, 'High': 121.1, 'Low': 105.5, 'Close': 118.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 11:30:00+0530', tz='UTC+05:30'), 'Open': 118.65, 'High': 118.65, 'Low': 109.55, 'Close': 113.6}}
+
+REPLAY TIME: 2026-05-21 11:56:00+05:30
+
+REPLAY TIME: 2026-05-21 11:57:00+05:30
+
+REPLAY TIME: 2026-05-21 11:58:00+05:30
+
+REPLAY TIME: 2026-05-21 11:59:00+05:30
+
+REPLAY TIME: 2026-05-21 12:00:00+05:30
+
+INDEX
+{'Open': 23717.7, 'High': 23722.85, 'Low': 23717.35, 'Close': 23722.6}
+
+CALL
+{'Open': 106.75, 'High': 115.75, 'Low': 106.0, 'Close': 110.0}
+
+PUT
+{'Open': 256.8, 'High': 256.8, 'Low': 236.45, 'Close': 246.2}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 12:01:00+05:30
+
+REPLAY TIME: 2026-05-21 12:02:00+05:30
+
+REPLAY TIME: 2026-05-21 12:03:00+05:30
+
+REPLAY TIME: 2026-05-21 12:04:00+05:30
+
+REPLAY TIME: 2026-05-21 12:05:00+05:30
+
+INDEX
+{'Open': 23731.85, 'High': 23735.3, 'Low': 23727.6, 'Close': 23732.15}
+
+CALL
+{'Open': 109.9, 'High': 113.7, 'Low': 105.8, 'Close': 111.4}
+
+PUT
+{'Open': 246.6, 'High': 251.7, 'Low': 239.0, 'Close': 243.35}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 12:06:00+05:30
+
+REPLAY TIME: 2026-05-21 12:07:00+05:30
+
+REPLAY TIME: 2026-05-21 12:08:00+05:30
+
+REPLAY TIME: 2026-05-21 12:09:00+05:30
+
+REPLAY TIME: 2026-05-21 12:10:00+05:30
+
+INDEX
+{'Open': 23735.75, 'High': 23740.9, 'Low': 23734.2, 'Close': 23735.5}
+
+CALL
+{'Open': 111.65, 'High': 113.5, 'Low': 98.0, 'Close': 99.65}
+
+PUT
+{'Open': 242.7, 'High': 270.2, 'Low': 240.65, 'Close': 268.75}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'entry_price': 23734.2, 'sl_price': 23717.35, 'target_price': 23767.900000000005, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 36, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:00:00+0530', tz='UTC+05:30'), 'Open': 23717.7, 'High': 23722.85, 'Low': 23717.35, 'Close': 23722.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:05:00+0530', tz='UTC+05:30'), 'Open': 23731.85, 'High': 23735.3, 'Low': 23727.6, 'Close': 23732.15}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 23735.75, 'High': 23740.9, 'Low': 23734.2, 'Close': 23735.5}}
+
+REPLAY TIME: 2026-05-21 12:11:00+05:30
+
+REPLAY TIME: 2026-05-21 12:12:00+05:30
+
+REPLAY TIME: 2026-05-21 12:13:00+05:30
+
+REPLAY TIME: 2026-05-21 12:14:00+05:30
+
+REPLAY TIME: 2026-05-21 12:15:00+05:30
+
+INDEX
+{'Open': 23706.05, 'High': 23709.25, 'Low': 23702.85, 'Close': 23708.75}
+
+CALL
+{'Open': 99.45, 'High': 106.0, 'Low': 95.4, 'Close': 100.9}
+
+PUT
+{'Open': 268.85, 'High': 278.2, 'Low': 254.7, 'Close': 267.15}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'entry_price': 254.7, 'sl_price': 239.0, 'target_price': 286.09999999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 37, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:05:00+0530', tz='UTC+05:30'), 'Open': 246.6, 'High': 251.7, 'Low': 239.0, 'Close': 243.35}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 242.7, 'High': 270.2, 'Low': 240.65, 'Close': 268.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'Open': 268.85, 'High': 278.2, 'Low': 254.7, 'Close': 267.15}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'entry_price': 23734.2, 'sl_price': 23717.35, 'target_price': 23767.900000000005, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 36, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:00:00+0530', tz='UTC+05:30'), 'Open': 23717.7, 'High': 23722.85, 'Low': 23717.35, 'Close': 23722.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:05:00+0530', tz='UTC+05:30'), 'Open': 23731.85, 'High': 23735.3, 'Low': 23727.6, 'Close': 23732.15}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 23735.75, 'High': 23740.9, 'Low': 23734.2, 'Close': 23735.5}}
+
+REPLAY TIME: 2026-05-21 12:16:00+05:30
+
+REPLAY TIME: 2026-05-21 12:17:00+05:30
+
+REPLAY TIME: 2026-05-21 12:18:00+05:30
+
+REPLAY TIME: 2026-05-21 12:19:00+05:30
+
+REPLAY TIME: 2026-05-21 12:20:00+05:30
+
+INDEX
+{'Open': 23710.3, 'High': 23714.05, 'Low': 23700.15, 'Close': 23702.9}
+
+CALL
+{'Open': 100.75, 'High': 102.9, 'Low': 95.4, 'Close': 96.15}
+
+PUT
+{'Open': 267.45, 'High': 279.25, 'Low': 261.8, 'Close': 278.2}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'entry_price': 23714.05, 'sl_price': 23740.9, 'target_price': 23660.349999999995, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 23735.75, 'High': 23740.9, 'Low': 23734.2, 'Close': 23735.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'Open': 23706.05, 'High': 23709.25, 'Low': 23702.85, 'Close': 23708.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 23710.3, 'High': 23714.05, 'Low': 23700.15, 'Close': 23702.9}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'entry_price': 23714.05, 'sl_price': 23740.9, 'target_price': 23660.349999999995, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 23735.75, 'High': 23740.9, 'Low': 23734.2, 'Close': 23735.5}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'Open': 23706.05, 'High': 23709.25, 'Low': 23702.85, 'Close': 23708.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 23710.3, 'High': 23714.05, 'Low': 23700.15, 'Close': 23702.9}}
+
+REPLAY TIME: 2026-05-21 12:21:00+05:30
+
+REPLAY TIME: 2026-05-21 12:22:00+05:30
+
+REPLAY TIME: 2026-05-21 12:23:00+05:30
+
+REPLAY TIME: 2026-05-21 12:24:00+05:30
+
+REPLAY TIME: 2026-05-21 12:25:00+05:30
+
+INDEX
+{'Open': 23692.55, 'High': 23696.25, 'Low': 23690.65, 'Close': 23695.05}
+
+CALL
+{'Open': 95.85, 'High': 98.25, 'Low': 82.15, 'Close': 85.55}
+
+PUT
+{'Open': 278.45, 'High': 323.25, 'Low': 270.0, 'Close': 309.1}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 12:26:00+05:30
+
+REPLAY TIME: 2026-05-21 12:27:00+05:30
+
+REPLAY TIME: 2026-05-21 12:28:00+05:30
+
+REPLAY TIME: 2026-05-21 12:29:00+05:30
+
+REPLAY TIME: 2026-05-21 12:30:00+05:30
+
+INDEX
+{'Open': 23663.4, 'High': 23664.35, 'Low': 23654.65, 'Close': 23654.65}
+
+CALL
+{'Open': 85.75, 'High': 89.0, 'Low': 81.95, 'Close': 85.8}
+
+PUT
+{'Open': 309.9, 'High': 320.0, 'Low': 296.0, 'Close': 305.0}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 23664.35, 'sl_price': 23714.05, 'target_price': 23564.949999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 23710.3, 'High': 23714.05, 'Low': 23700.15, 'Close': 23702.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 23692.55, 'High': 23696.25, 'Low': 23690.65, 'Close': 23695.05}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 23663.4, 'High': 23664.35, 'Low': 23654.65, 'Close': 23654.65}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 89.0, 'sl_price': 102.9, 'target_price': 61.19999999999999, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 100.75, 'High': 102.9, 'Low': 95.4, 'Close': 96.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 95.85, 'High': 98.25, 'Low': 82.15, 'Close': 85.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 89.0, 'Low': 81.95, 'Close': 85.8}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 296.0, 'sl_price': 261.8, 'target_price': 364.4, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 40, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 267.45, 'High': 279.25, 'Low': 261.8, 'Close': 278.2}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 278.45, 'High': 323.25, 'Low': 270.0, 'Close': 309.1}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 309.9, 'High': 320.0, 'Low': 296.0, 'Close': 305.0}}
+
+PUT FVG SETUP CREATED
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 23664.35, 'sl_price': 23714.05, 'target_price': 23564.949999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 23710.3, 'High': 23714.05, 'Low': 23700.15, 'Close': 23702.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 23692.55, 'High': 23696.25, 'Low': 23690.65, 'Close': 23695.05}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 23663.4, 'High': 23664.35, 'Low': 23654.65, 'Close': 23654.65}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 89.0, 'sl_price': 102.9, 'target_price': 61.19999999999999, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 100.75, 'High': 102.9, 'Low': 95.4, 'Close': 96.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 95.85, 'High': 98.25, 'Low': 82.15, 'Close': 85.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 89.0, 'Low': 81.95, 'Close': 85.8}}
+
+REPLAY TIME: 2026-05-21 12:31:00+05:30
+
+REPLAY TIME: 2026-05-21 12:32:00+05:30
+
+REPLAY TIME: 2026-05-21 12:33:00+05:30
+
+REPLAY TIME: 2026-05-21 12:34:00+05:30
+
+REPLAY TIME: 2026-05-21 12:35:00+05:30
+
+INDEX
+{'Open': 23669.35, 'High': 23669.85, 'Low': 23659.65, 'Close': 23659.75}
+
+CALL
+{'Open': 85.75, 'High': 86.95, 'Low': 77.55, 'Close': 79.2}
+
+PUT
+{'Open': 305.55, 'High': 348.35, 'Low': 303.45, 'Close': 339.55}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'entry_price': 23669.85, 'sl_price': 23696.25, 'target_price': 23617.049999999996, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 23692.55, 'High': 23696.25, 'Low': 23690.65, 'Close': 23695.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 23663.4, 'High': 23664.35, 'Low': 23654.65, 'Close': 23654.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 23669.35, 'High': 23669.85, 'Low': 23659.65, 'Close': 23659.75}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'entry_price': 23669.85, 'sl_price': 23696.25, 'target_price': 23617.049999999996, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 23692.55, 'High': 23696.25, 'Low': 23690.65, 'Close': 23695.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 23663.4, 'High': 23664.35, 'Low': 23654.65, 'Close': 23654.65}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 23669.35, 'High': 23669.85, 'Low': 23659.65, 'Close': 23659.75}}
+
+REPLAY TIME: 2026-05-21 12:36:00+05:30
+
+REPLAY TIME: 2026-05-21 12:37:00+05:30
+
+REPLAY TIME: 2026-05-21 12:38:00+05:30
+
+REPLAY TIME: 2026-05-21 12:39:00+05:30
+
+REPLAY TIME: 2026-05-21 12:40:00+05:30
+
+INDEX
+{'Open': 23632.1, 'High': 23634.3, 'Low': 23618.1, 'Close': 23619.25}
+
+CALL
+{'Open': 79.2, 'High': 80.7, 'Low': 72.15, 'Close': 78.75}
+
+PUT
+{'Open': 338.0, 'High': 355.65, 'Low': 326.0, 'Close': 335.3}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'entry_price': 80.7, 'sl_price': 89.0, 'target_price': 64.10000000000001, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 89.0, 'Low': 81.95, 'Close': 85.8}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 86.95, 'Low': 77.55, 'Close': 79.2}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 79.2, 'High': 80.7, 'Low': 72.15, 'Close': 78.75}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'entry_price': 326.0, 'sl_price': 296.0, 'target_price': 386.0, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 42, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 309.9, 'High': 320.0, 'Low': 296.0, 'Close': 305.0}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 305.55, 'High': 348.35, 'Low': 303.45, 'Close': 339.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 338.0, 'High': 355.65, 'Low': 326.0, 'Close': 335.3}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'entry_price': 254.7, 'sl_price': 239.0, 'target_price': 286.09999999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 37, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:05:00+0530', tz='UTC+05:30'), 'Open': 246.6, 'High': 251.7, 'Low': 239.0, 'Close': 243.35}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:10:00+0530', tz='UTC+05:30'), 'Open': 242.7, 'High': 270.2, 'Low': 240.65, 'Close': 268.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:15:00+0530', tz='UTC+05:30'), 'Open': 268.85, 'High': 278.2, 'Low': 254.7, 'Close': 267.15}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'entry_price': 80.7, 'sl_price': 89.0, 'target_price': 64.10000000000001, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 89.0, 'Low': 81.95, 'Close': 85.8}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 85.75, 'High': 86.95, 'Low': 77.55, 'Close': 79.2}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 79.2, 'High': 80.7, 'Low': 72.15, 'Close': 78.75}}
+
+REPLAY TIME: 2026-05-21 12:41:00+05:30
+
+REPLAY TIME: 2026-05-21 12:42:00+05:30
+
+REPLAY TIME: 2026-05-21 12:43:00+05:30
+
+REPLAY TIME: 2026-05-21 12:44:00+05:30
+
+REPLAY TIME: 2026-05-21 12:45:00+05:30
+
+INDEX
+{'Open': 23641.25, 'High': 23641.25, 'Low': 23619.85, 'Close': 23623.35}
+
+CALL
+{'Open': 78.4, 'High': 78.6, 'Low': 72.75, 'Close': 76.85}
+
+PUT
+{'Open': 337.6, 'High': 358.9, 'Low': 335.7, 'Close': 342.1}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:45:00+0530', tz='UTC+05:30'), 'entry_price': 23641.25, 'sl_price': 23669.85, 'target_price': 23584.050000000003, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 23669.35, 'High': 23669.85, 'Low': 23659.65, 'Close': 23659.75}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 23632.1, 'High': 23634.3, 'Low': 23618.1, 'Close': 23619.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:45:00+0530', tz='UTC+05:30'), 'Open': 23641.25, 'High': 23641.25, 'Low': 23619.85, 'Close': 23623.35}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 12:45:00+0530', tz='UTC+05:30'), 'entry_price': 23641.25, 'sl_price': 23669.85, 'target_price': 23584.050000000003, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 23669.35, 'High': 23669.85, 'Low': 23659.65, 'Close': 23659.75}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 23632.1, 'High': 23634.3, 'Low': 23618.1, 'Close': 23619.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:45:00+0530', tz='UTC+05:30'), 'Open': 23641.25, 'High': 23641.25, 'Low': 23619.85, 'Close': 23623.35}}
+
+REPLAY TIME: 2026-05-21 12:46:00+05:30
+
+REPLAY TIME: 2026-05-21 12:47:00+05:30
+
+REPLAY TIME: 2026-05-21 12:48:00+05:30
+
+REPLAY TIME: 2026-05-21 12:49:00+05:30
+
+REPLAY TIME: 2026-05-21 12:50:00+05:30
+
+INDEX
+{'Open': 23631.2, 'High': 23636.9, 'Low': 23630.3, 'Close': 23635.85}
+
+CALL
+{'Open': 76.6, 'High': 79.95, 'Low': 76.35, 'Close': 78.7}
+
+PUT
+{'Open': 344.1, 'High': 346.0, 'Low': 328.75, 'Close': 333.15}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 12:51:00+05:30
+
+REPLAY TIME: 2026-05-21 12:52:00+05:30
+
+REPLAY TIME: 2026-05-21 12:53:00+05:30
+
+REPLAY TIME: 2026-05-21 12:54:00+05:30
+
+REPLAY TIME: 2026-05-21 12:55:00+05:30
+
+INDEX
+{'Open': 23641.35, 'High': 23643.3, 'Low': 23635.95, 'Close': 23636.4}
+
+CALL
+{'Open': 78.7, 'High': 79.8, 'Low': 76.65, 'Close': 77.15}
+
+PUT
+{'Open': 334.0, 'High': 345.7, 'Low': 331.45, 'Close': 341.55}
+
+ANALYZING MARKET...
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'entry_price': 296.0, 'sl_price': 261.8, 'target_price': 364.4, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 40, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:20:00+0530', tz='UTC+05:30'), 'Open': 267.45, 'High': 279.25, 'Low': 261.8, 'Close': 278.2}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:25:00+0530', tz='UTC+05:30'), 'Open': 278.45, 'High': 323.25, 'Low': 270.0, 'Close': 309.1}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 309.9, 'High': 320.0, 'Low': 296.0, 'Close': 305.0}}
+
+REPLAY TIME: 2026-05-21 12:56:00+05:30
+
+REPLAY TIME: 2026-05-21 12:57:00+05:30
+
+REPLAY TIME: 2026-05-21 12:58:00+05:30
+
+REPLAY TIME: 2026-05-21 12:59:00+05:30
+
+REPLAY TIME: 2026-05-21 13:00:00+05:30
+
+INDEX
+{'Open': 23625.2, 'High': 23627.5, 'Low': 23620.25, 'Close': 23620.7}
+
+CALL
+{'Open': 76.95, 'High': 78.7, 'Low': 72.35, 'Close': 76.45}
+
+PUT
+{'Open': 341.95, 'High': 371.05, 'Low': 336.75, 'Close': 346.75}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 13:01:00+05:30
+
+REPLAY TIME: 2026-05-21 13:02:00+05:30
+
+REPLAY TIME: 2026-05-21 13:03:00+05:30
+
+REPLAY TIME: 2026-05-21 13:04:00+05:30
+
+REPLAY TIME: 2026-05-21 13:05:00+05:30
+
+INDEX
+{'Open': 23619.85, 'High': 23625.55, 'Low': 23619.0, 'Close': 23624.05}
+
+CALL
+{'Open': 76.4, 'High': 80.75, 'Low': 75.4, 'Close': 79.6}
+
+PUT
+{'Open': 347.3, 'High': 349.75, 'Low': 328.15, 'Close': 328.15}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'entry_price': 23625.55, 'sl_price': 23643.3, 'target_price': 23590.05, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:55:00+0530', tz='UTC+05:30'), 'Open': 23641.35, 'High': 23643.3, 'Low': 23635.95, 'Close': 23636.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 23625.2, 'High': 23627.5, 'Low': 23620.25, 'Close': 23620.7}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 23619.85, 'High': 23625.55, 'Low': 23619.0, 'Close': 23624.05}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'entry_price': 326.0, 'sl_price': 296.0, 'target_price': 386.0, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 42, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:30:00+0530', tz='UTC+05:30'), 'Open': 309.9, 'High': 320.0, 'Low': 296.0, 'Close': 305.0}, 'candle_2': {'DateTime': Timestamp('2026-05-21 12:35:00+0530', tz='UTC+05:30'), 'Open': 305.55, 'High': 348.35, 'Low': 303.45, 'Close': 339.55}, 'candle_3': {'DateTime': Timestamp('2026-05-21 12:40:00+0530', tz='UTC+05:30'), 'Open': 338.0, 'High': 355.65, 'Low': 326.0, 'Close': 335.3}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'entry_price': 23625.55, 'sl_price': 23643.3, 'target_price': 23590.05, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 12:55:00+0530', tz='UTC+05:30'), 'Open': 23641.35, 'High': 23643.3, 'Low': 23635.95, 'Close': 23636.4}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 23625.2, 'High': 23627.5, 'Low': 23620.25, 'Close': 23620.7}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 23619.85, 'High': 23625.55, 'Low': 23619.0, 'Close': 23624.05}}
+
+REPLAY TIME: 2026-05-21 13:06:00+05:30
+
+REPLAY TIME: 2026-05-21 13:07:00+05:30
+
+REPLAY TIME: 2026-05-21 13:08:00+05:30
+
+REPLAY TIME: 2026-05-21 13:09:00+05:30
+
+REPLAY TIME: 2026-05-21 13:10:00+05:30
+
+INDEX
+{'Open': 23637.8, 'High': 23651.15, 'Low': 23637.8, 'Close': 23648.9}
+
+CALL
+{'Open': 79.6, 'High': 82.9, 'Low': 79.0, 'Close': 79.35}
+
+PUT
+{'Open': 329.0, 'High': 330.5, 'Low': 313.95, 'Close': 324.85}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'entry_price': 79.0, 'sl_price': 72.35, 'target_price': 92.30000000000001, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 48, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 76.95, 'High': 78.7, 'Low': 72.35, 'Close': 76.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 76.4, 'High': 80.75, 'Low': 75.4, 'Close': 79.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 79.6, 'High': 82.9, 'Low': 79.0, 'Close': 79.35}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'entry_price': 330.5, 'sl_price': 371.05, 'target_price': 249.39999999999998, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 341.95, 'High': 371.05, 'Low': 336.75, 'Close': 346.75}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 347.3, 'High': 349.75, 'Low': 328.15, 'Close': 328.15}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 329.0, 'High': 330.5, 'Low': 313.95, 'Close': 324.85}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'entry_price': 330.5, 'sl_price': 371.05, 'target_price': 249.39999999999998, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 341.95, 'High': 371.05, 'Low': 336.75, 'Close': 346.75}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 347.3, 'High': 349.75, 'Low': 328.15, 'Close': 328.15}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 329.0, 'High': 330.5, 'Low': 313.95, 'Close': 324.85}}
+
+REPLAY TIME: 2026-05-21 13:11:00+05:30
+
+REPLAY TIME: 2026-05-21 13:12:00+05:30
+
+REPLAY TIME: 2026-05-21 13:13:00+05:30
+
+REPLAY TIME: 2026-05-21 13:14:00+05:30
+
+REPLAY TIME: 2026-05-21 13:15:00+05:30
+
+INDEX
+{'Open': 23641.25, 'High': 23642.65, 'Low': 23636.3, 'Close': 23640.3}
+
+CALL
+{'Open': 79.6, 'High': 82.3, 'Low': 77.45, 'Close': 80.7}
+
+PUT
+{'Open': 323.65, 'High': 331.2, 'Low': 314.5, 'Close': 318.65}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:15:00+0530', tz='UTC+05:30'), 'entry_price': 23636.3, 'sl_price': 23619.0, 'target_price': 23670.899999999998, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 49, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 23619.85, 'High': 23625.55, 'Low': 23619.0, 'Close': 23624.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 23637.8, 'High': 23651.15, 'Low': 23637.8, 'Close': 23648.9}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:15:00+0530', tz='UTC+05:30'), 'Open': 23641.25, 'High': 23642.65, 'Low': 23636.3, 'Close': 23640.3}}
+
+REPLAY TIME: 2026-05-21 13:16:00+05:30
+
+REPLAY TIME: 2026-05-21 13:17:00+05:30
+
+REPLAY TIME: 2026-05-21 13:18:00+05:30
+
+REPLAY TIME: 2026-05-21 13:19:00+05:30
+
+REPLAY TIME: 2026-05-21 13:20:00+05:30
+
+INDEX
+{'Open': 23643.05, 'High': 23651.1, 'Low': 23639.6, 'Close': 23648.65}
+
+CALL
+{'Open': 80.95, 'High': 81.55, 'Low': 77.65, 'Close': 78.8}
+
+PUT
+{'Open': 320.3, 'High': 328.55, 'Low': 316.3, 'Close': 322.1}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 13:21:00+05:30
+
+REPLAY TIME: 2026-05-21 13:22:00+05:30
+
+REPLAY TIME: 2026-05-21 13:23:00+05:30
+
+REPLAY TIME: 2026-05-21 13:24:00+05:30
+
+REPLAY TIME: 2026-05-21 13:25:00+05:30
+
+INDEX
+{'Open': 23637.8, 'High': 23643.3, 'Low': 23636.8, 'Close': 23638.75}
+
+CALL
+{'Open': 78.85, 'High': 80.5, 'Low': 75.05, 'Close': 76.15}
+
+PUT
+{'Open': 322.1, 'High': 330.6, 'Low': 314.55, 'Close': 327.55}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 13:26:00+05:30
+
+REPLAY TIME: 2026-05-21 13:27:00+05:30
+
+REPLAY TIME: 2026-05-21 13:28:00+05:30
+
+REPLAY TIME: 2026-05-21 13:29:00+05:30
+
+REPLAY TIME: 2026-05-21 13:30:00+05:30
+
+INDEX
+{'Open': 23632.4, 'High': 23634.15, 'Low': 23624.55, 'Close': 23625.6}
+
+CALL
+{'Open': 76.3, 'High': 82.75, 'Low': 73.35, 'Close': 81.25}
+
+PUT
+{'Open': 327.8, 'High': 336.15, 'Low': 304.25, 'Close': 304.25}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'entry_price': 23634.15, 'sl_price': 23651.1, 'target_price': 23600.250000000007, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:20:00+0530', tz='UTC+05:30'), 'Open': 23643.05, 'High': 23651.1, 'Low': 23639.6, 'Close': 23648.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:25:00+0530', tz='UTC+05:30'), 'Open': 23637.8, 'High': 23643.3, 'Low': 23636.8, 'Close': 23638.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 23632.4, 'High': 23634.15, 'Low': 23624.55, 'Close': 23625.6}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:15:00+0530', tz='UTC+05:30'), 'entry_price': 23636.3, 'sl_price': 23619.0, 'target_price': 23670.899999999998, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 49, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 23619.85, 'High': 23625.55, 'Low': 23619.0, 'Close': 23624.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 23637.8, 'High': 23651.15, 'Low': 23637.8, 'Close': 23648.9}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:15:00+0530', tz='UTC+05:30'), 'Open': 23641.25, 'High': 23642.65, 'Low': 23636.3, 'Close': 23640.3}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'entry_price': 23634.15, 'sl_price': 23651.1, 'target_price': 23600.250000000007, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:20:00+0530', tz='UTC+05:30'), 'Open': 23643.05, 'High': 23651.1, 'Low': 23639.6, 'Close': 23648.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:25:00+0530', tz='UTC+05:30'), 'Open': 23637.8, 'High': 23643.3, 'Low': 23636.8, 'Close': 23638.75}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 23632.4, 'High': 23634.15, 'Low': 23624.55, 'Close': 23625.6}}
+
+REPLAY TIME: 2026-05-21 13:31:00+05:30
+
+REPLAY TIME: 2026-05-21 13:32:00+05:30
+
+REPLAY TIME: 2026-05-21 13:33:00+05:30
+
+REPLAY TIME: 2026-05-21 13:34:00+05:30
+
+REPLAY TIME: 2026-05-21 13:35:00+05:30
+
+INDEX
+{'Open': 23648.35, 'High': 23651.7, 'Low': 23645.25, 'Close': 23651.6}
+
+CALL
+{'Open': 81.05, 'High': 89.7, 'Low': 79.55, 'Close': 83.35}
+
+PUT
+{'Open': 304.0, 'High': 309.7, 'Low': 284.6, 'Close': 296.8}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'entry_price': 309.7, 'sl_price': 330.6, 'target_price': 267.8999999999999, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:25:00+0530', tz='UTC+05:30'), 'Open': 322.1, 'High': 330.6, 'Low': 314.55, 'Close': 327.55}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 327.8, 'High': 336.15, 'Low': 304.25, 'Close': 304.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 304.0, 'High': 309.7, 'Low': 284.6, 'Close': 296.8}}
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'entry_price': 79.0, 'sl_price': 72.35, 'target_price': 92.30000000000001, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 48, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:00:00+0530', tz='UTC+05:30'), 'Open': 76.95, 'High': 78.7, 'Low': 72.35, 'Close': 76.45}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:05:00+0530', tz='UTC+05:30'), 'Open': 76.4, 'High': 80.75, 'Low': 75.4, 'Close': 79.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:10:00+0530', tz='UTC+05:30'), 'Open': 79.6, 'High': 82.9, 'Low': 79.0, 'Close': 79.35}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'entry_price': 309.7, 'sl_price': 330.6, 'target_price': 267.8999999999999, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:25:00+0530', tz='UTC+05:30'), 'Open': 322.1, 'High': 330.6, 'Low': 314.55, 'Close': 327.55}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 327.8, 'High': 336.15, 'Low': 304.25, 'Close': 304.25}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 304.0, 'High': 309.7, 'Low': 284.6, 'Close': 296.8}}
+
+REPLAY TIME: 2026-05-21 13:36:00+05:30
+
+REPLAY TIME: 2026-05-21 13:37:00+05:30
+
+REPLAY TIME: 2026-05-21 13:38:00+05:30
+
+REPLAY TIME: 2026-05-21 13:39:00+05:30
+
+REPLAY TIME: 2026-05-21 13:40:00+05:30
+
+INDEX
+{'Open': 23663.5, 'High': 23668.95, 'Low': 23662.2, 'Close': 23668.4}
+
+CALL
+{'Open': 83.55, 'High': 93.2, 'Low': 83.25, 'Close': 90.85}
+
+PUT
+{'Open': 299.85, 'High': 300.1, 'Low': 272.8, 'Close': 277.15}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 23662.2, 'sl_price': 23624.55, 'target_price': 23737.500000000004, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 54, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 23632.4, 'High': 23634.15, 'Low': 23624.55, 'Close': 23625.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 23648.35, 'High': 23651.7, 'Low': 23645.25, 'Close': 23651.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 23663.5, 'High': 23668.95, 'Low': 23662.2, 'Close': 23668.4}}
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 83.25, 'sl_price': 73.35, 'target_price': 103.05000000000001, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 54, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 76.3, 'High': 82.75, 'Low': 73.35, 'Close': 81.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 81.05, 'High': 89.7, 'Low': 79.55, 'Close': 83.35}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 83.55, 'High': 93.2, 'Low': 83.25, 'Close': 90.85}}
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 300.1, 'sl_price': 336.15, 'target_price': 228.0000000000001, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 327.8, 'High': 336.15, 'Low': 304.25, 'Close': 304.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 304.0, 'High': 309.7, 'Low': 284.6, 'Close': 296.8}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 299.85, 'High': 300.1, 'Low': 272.8, 'Close': 277.15}}
+
+CALL FVG SETUP CREATED
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'PUT', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 300.1, 'sl_price': 336.15, 'target_price': 228.0000000000001, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 327.8, 'High': 336.15, 'Low': 304.25, 'Close': 304.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 304.0, 'High': 309.7, 'Low': 284.6, 'Close': 296.8}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 299.85, 'High': 300.1, 'Low': 272.8, 'Close': 277.15}}
+
+REPLAY TIME: 2026-05-21 13:41:00+05:30
+
+REPLAY TIME: 2026-05-21 13:42:00+05:30
+
+REPLAY TIME: 2026-05-21 13:43:00+05:30
+
+REPLAY TIME: 2026-05-21 13:44:00+05:30
+
+REPLAY TIME: 2026-05-21 13:45:00+05:30
+
+INDEX
+{'Open': 23681.75, 'High': 23686.75, 'Low': 23681.35, 'Close': 23683.65}
+
+CALL
+{'Open': 90.5, 'High': 93.8, 'Low': 84.3, 'Close': 84.5}
+
+PUT
+{'Open': 278.2, 'High': 294.25, 'Low': 269.5, 'Close': 293.25}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'entry_price': 23681.35, 'sl_price': 23645.25, 'target_price': 23753.549999999996, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 55, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 23648.35, 'High': 23651.7, 'Low': 23645.25, 'Close': 23651.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 23663.5, 'High': 23668.95, 'Low': 23662.2, 'Close': 23668.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'Open': 23681.75, 'High': 23686.75, 'Low': 23681.35, 'Close': 23683.65}}
+
+REPLAY TIME: 2026-05-21 13:46:00+05:30
+
+REPLAY TIME: 2026-05-21 13:47:00+05:30
+
+REPLAY TIME: 2026-05-21 13:48:00+05:30
+
+REPLAY TIME: 2026-05-21 13:49:00+05:30
+
+REPLAY TIME: 2026-05-21 13:50:00+05:30
+
+INDEX
+{'Open': 23665.0, 'High': 23666.45, 'Low': 23654.85, 'Close': 23656.8}
+
+CALL
+{'Open': 84.5, 'High': 85.6, 'Low': 78.15, 'Close': 81.15}
+
+PUT
+{'Open': 295.0, 'High': 310.45, 'Low': 292.5, 'Close': 300.3}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 23662.2, 'sl_price': 23624.55, 'target_price': 23737.500000000004, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 54, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 23632.4, 'High': 23634.15, 'Low': 23624.55, 'Close': 23625.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 23648.35, 'High': 23651.7, 'Low': 23645.25, 'Close': 23651.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 23663.5, 'High': 23668.95, 'Low': 23662.2, 'Close': 23668.4}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'entry_price': 23681.35, 'sl_price': 23645.25, 'target_price': 23753.549999999996, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 55, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 23648.35, 'High': 23651.7, 'Low': 23645.25, 'Close': 23651.6}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 23663.5, 'High': 23668.95, 'Low': 23662.2, 'Close': 23668.4}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'Open': 23681.75, 'High': 23686.75, 'Low': 23681.35, 'Close': 23683.65}}
+
+REPLAY TIME: 2026-05-21 13:51:00+05:30
+
+REPLAY TIME: 2026-05-21 13:52:00+05:30
+
+REPLAY TIME: 2026-05-21 13:53:00+05:30
+
+REPLAY TIME: 2026-05-21 13:54:00+05:30
+
+REPLAY TIME: 2026-05-21 13:55:00+05:30
+
+INDEX
+{'Open': 23651.6, 'High': 23654.0, 'Low': 23648.3, 'Close': 23650.0}
+
+CALL
+{'Open': 81.05, 'High': 91.3, 'Low': 76.3, 'Close': 88.4}
+
+PUT
+{'Open': 302.7, 'High': 316.45, 'Low': 276.7, 'Close': 285.3}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:55:00+0530', tz='UTC+05:30'), 'entry_price': 23654.0, 'sl_price': 23686.75, 'target_price': 23588.5, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'Open': 23681.75, 'High': 23686.75, 'Low': 23681.35, 'Close': 23683.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:50:00+0530', tz='UTC+05:30'), 'Open': 23665.0, 'High': 23666.45, 'Low': 23654.85, 'Close': 23656.8}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:55:00+0530', tz='UTC+05:30'), 'Open': 23651.6, 'High': 23654.0, 'Low': 23648.3, 'Close': 23650.0}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 13:55:00+0530', tz='UTC+05:30'), 'entry_price': 23654.0, 'sl_price': 23686.75, 'target_price': 23588.5, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:45:00+0530', tz='UTC+05:30'), 'Open': 23681.75, 'High': 23686.75, 'Low': 23681.35, 'Close': 23683.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:50:00+0530', tz='UTC+05:30'), 'Open': 23665.0, 'High': 23666.45, 'Low': 23654.85, 'Close': 23656.8}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:55:00+0530', tz='UTC+05:30'), 'Open': 23651.6, 'High': 23654.0, 'Low': 23648.3, 'Close': 23650.0}}
+
+REPLAY TIME: 2026-05-21 13:56:00+05:30
+
+REPLAY TIME: 2026-05-21 13:57:00+05:30
+
+REPLAY TIME: 2026-05-21 13:58:00+05:30
+
+REPLAY TIME: 2026-05-21 13:59:00+05:30
+
+REPLAY TIME: 2026-05-21 14:00:00+05:30
+
+INDEX
+{'Open': 23673.95, 'High': 23674.05, 'Low': 23657.7, 'Close': 23659.05}
+
+CALL
+{'Open': 88.55, 'High': 88.6, 'Low': 79.65, 'Close': 82.5}
+
+PUT
+{'Open': 285.45, 'High': 309.6, 'Low': 285.45, 'Close': 298.25}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 14:01:00+05:30
+
+REPLAY TIME: 2026-05-21 14:02:00+05:30
+
+REPLAY TIME: 2026-05-21 14:03:00+05:30
+
+REPLAY TIME: 2026-05-21 14:04:00+05:30
+
+REPLAY TIME: 2026-05-21 14:05:00+05:30
+
+INDEX
+{'Open': 23648.65, 'High': 23651.1, 'Low': 23645.1, 'Close': 23648.6}
+
+CALL
+{'Open': 82.45, 'High': 83.25, 'Low': 78.7, 'Close': 80.95}
+
+PUT
+{'Open': 299.75, 'High': 313.8, 'Low': 298.75, 'Close': 306.4}
+
+ANALYZING MARKET...
+
+FVG EXPIRED
+{'type': 'BULLISH', 'chart_type': 'CALL', 'created_time': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'entry_price': 83.25, 'sl_price': 73.35, 'target_price': 103.05000000000001, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 54, 'candle_1': {'DateTime': Timestamp('2026-05-21 13:30:00+0530', tz='UTC+05:30'), 'Open': 76.3, 'High': 82.75, 'Low': 73.35, 'Close': 81.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 13:35:00+0530', tz='UTC+05:30'), 'Open': 81.05, 'High': 89.7, 'Low': 79.55, 'Close': 83.35}, 'candle_3': {'DateTime': Timestamp('2026-05-21 13:40:00+0530', tz='UTC+05:30'), 'Open': 83.55, 'High': 93.2, 'Low': 83.25, 'Close': 90.85}}
+
+REPLAY TIME: 2026-05-21 14:06:00+05:30
+
+REPLAY TIME: 2026-05-21 14:07:00+05:30
+
+REPLAY TIME: 2026-05-21 14:08:00+05:30
+
+REPLAY TIME: 2026-05-21 14:09:00+05:30
+
+REPLAY TIME: 2026-05-21 14:10:00+05:30
+
+INDEX
+{'Open': 23642.55, 'High': 23644.55, 'Low': 23638.1, 'Close': 23642.2}
+
+CALL
+{'Open': 81.0, 'High': 84.9, 'Low': 78.7, 'Close': 80.75}
+
+PUT
+{'Open': 306.85, 'High': 314.55, 'Low': 296.2, 'Close': 310.0}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'entry_price': 23644.55, 'sl_price': 23674.05, 'target_price': 23585.55, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:00:00+0530', tz='UTC+05:30'), 'Open': 23673.95, 'High': 23674.05, 'Low': 23657.7, 'Close': 23659.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:05:00+0530', tz='UTC+05:30'), 'Open': 23648.65, 'High': 23651.1, 'Low': 23645.1, 'Close': 23648.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'Open': 23642.55, 'High': 23644.55, 'Low': 23638.1, 'Close': 23642.2}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'entry_price': 23644.55, 'sl_price': 23674.05, 'target_price': 23585.55, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:00:00+0530', tz='UTC+05:30'), 'Open': 23673.95, 'High': 23674.05, 'Low': 23657.7, 'Close': 23659.05}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:05:00+0530', tz='UTC+05:30'), 'Open': 23648.65, 'High': 23651.1, 'Low': 23645.1, 'Close': 23648.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'Open': 23642.55, 'High': 23644.55, 'Low': 23638.1, 'Close': 23642.2}}
+
+REPLAY TIME: 2026-05-21 14:11:00+05:30
+
+REPLAY TIME: 2026-05-21 14:12:00+05:30
+
+REPLAY TIME: 2026-05-21 14:13:00+05:30
+
+REPLAY TIME: 2026-05-21 14:14:00+05:30
+
+REPLAY TIME: 2026-05-21 14:15:00+05:30
+
+INDEX
+{'Open': 23652.1, 'High': 23652.1, 'Low': 23638.4, 'Close': 23647.9}
+
+CALL
+{'Open': 80.45, 'High': 84.25, 'Low': 77.8, 'Close': 83.3}
+
+PUT
+{'Open': 310.9, 'High': 321.55, 'Low': 303.0, 'Close': 306.6}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 14:16:00+05:30
+
+REPLAY TIME: 2026-05-21 14:17:00+05:30
+
+REPLAY TIME: 2026-05-21 14:18:00+05:30
+
+REPLAY TIME: 2026-05-21 14:19:00+05:30
+
+REPLAY TIME: 2026-05-21 14:20:00+05:30
+
+INDEX
+{'Open': 23651.75, 'High': 23663.15, 'Low': 23651.6, 'Close': 23663.1}
+
+CALL
+{'Open': 83.15, 'High': 88.5, 'Low': 82.35, 'Close': 87.35}
+
+PUT
+{'Open': 307.0, 'High': 309.45, 'Low': 291.9, 'Close': 292.6}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'entry_price': 23651.6, 'sl_price': 23638.1, 'target_price': 23678.6, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 62, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'Open': 23642.55, 'High': 23644.55, 'Low': 23638.1, 'Close': 23642.2}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:15:00+0530', tz='UTC+05:30'), 'Open': 23652.1, 'High': 23652.1, 'Low': 23638.4, 'Close': 23647.9}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'Open': 23651.75, 'High': 23663.15, 'Low': 23651.6, 'Close': 23663.1}}
+
+REPLAY TIME: 2026-05-21 14:21:00+05:30
+
+REPLAY TIME: 2026-05-21 14:22:00+05:30
+
+REPLAY TIME: 2026-05-21 14:23:00+05:30
+
+REPLAY TIME: 2026-05-21 14:24:00+05:30
+
+REPLAY TIME: 2026-05-21 14:25:00+05:30
+
+INDEX
+{'Open': 23671.15, 'High': 23676.2, 'Low': 23669.8, 'Close': 23675.6}
+
+CALL
+{'Open': 87.2, 'High': 89.85, 'Low': 80.25, 'Close': 82.0}
+
+PUT
+{'Open': 293.4, 'High': 310.0, 'Low': 286.2, 'Close': 306.7}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:25:00+0530', tz='UTC+05:30'), 'entry_price': 23669.8, 'sl_price': 23638.4, 'target_price': 23732.599999999995, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 63, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:15:00+0530', tz='UTC+05:30'), 'Open': 23652.1, 'High': 23652.1, 'Low': 23638.4, 'Close': 23647.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'Open': 23651.75, 'High': 23663.15, 'Low': 23651.6, 'Close': 23663.1}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:25:00+0530', tz='UTC+05:30'), 'Open': 23671.15, 'High': 23676.2, 'Low': 23669.8, 'Close': 23675.6}}
+
+REPLAY TIME: 2026-05-21 14:26:00+05:30
+
+REPLAY TIME: 2026-05-21 14:27:00+05:30
+
+REPLAY TIME: 2026-05-21 14:28:00+05:30
+
+REPLAY TIME: 2026-05-21 14:29:00+05:30
+
+REPLAY TIME: 2026-05-21 14:30:00+05:30
+
+INDEX
+{'Open': 23653.6, 'High': 23664.0, 'Low': 23650.4, 'Close': 23660.45}
+
+CALL
+{'Open': 81.75, 'High': 89.25, 'Low': 79.65, 'Close': 85.55}
+
+PUT
+{'Open': 307.35, 'High': 314.45, 'Low': 290.25, 'Close': 298.7}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'entry_price': 23651.6, 'sl_price': 23638.1, 'target_price': 23678.6, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 62, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:10:00+0530', tz='UTC+05:30'), 'Open': 23642.55, 'High': 23644.55, 'Low': 23638.1, 'Close': 23642.2}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:15:00+0530', tz='UTC+05:30'), 'Open': 23652.1, 'High': 23652.1, 'Low': 23638.4, 'Close': 23647.9}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'Open': 23651.75, 'High': 23663.15, 'Low': 23651.6, 'Close': 23663.1}}
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:25:00+0530', tz='UTC+05:30'), 'entry_price': 23669.8, 'sl_price': 23638.4, 'target_price': 23732.599999999995, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 63, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:15:00+0530', tz='UTC+05:30'), 'Open': 23652.1, 'High': 23652.1, 'Low': 23638.4, 'Close': 23647.9}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:20:00+0530', tz='UTC+05:30'), 'Open': 23651.75, 'High': 23663.15, 'Low': 23651.6, 'Close': 23663.1}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:25:00+0530', tz='UTC+05:30'), 'Open': 23671.15, 'High': 23676.2, 'Low': 23669.8, 'Close': 23675.6}}
+
+REPLAY TIME: 2026-05-21 14:31:00+05:30
+
+REPLAY TIME: 2026-05-21 14:32:00+05:30
+
+REPLAY TIME: 2026-05-21 14:33:00+05:30
+
+REPLAY TIME: 2026-05-21 14:34:00+05:30
+
+REPLAY TIME: 2026-05-21 14:35:00+05:30
+
+INDEX
+{'Open': 23661.1, 'High': 23676.1, 'Low': 23659.0, 'Close': 23672.35}
+
+CALL
+{'Open': 85.15, 'High': 91.45, 'Low': 83.8, 'Close': 85.25}
+
+PUT
+{'Open': 300.7, 'High': 302.9, 'Low': 286.0, 'Close': 295.85}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 14:36:00+05:30
+
+REPLAY TIME: 2026-05-21 14:37:00+05:30
+
+REPLAY TIME: 2026-05-21 14:38:00+05:30
+
+REPLAY TIME: 2026-05-21 14:39:00+05:30
+
+REPLAY TIME: 2026-05-21 14:40:00+05:30
+
+INDEX
+{'Open': 23663.7, 'High': 23667.2, 'Low': 23660.5, 'Close': 23662.25}
+
+CALL
+{'Open': 84.75, 'High': 98.55, 'Low': 83.9, 'Close': 86.55}
+
+PUT
+{'Open': 294.85, 'High': 297.0, 'Low': 266.5, 'Close': 289.7}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 14:41:00+05:30
+
+REPLAY TIME: 2026-05-21 14:42:00+05:30
+
+REPLAY TIME: 2026-05-21 14:43:00+05:30
+
+REPLAY TIME: 2026-05-21 14:44:00+05:30
+
+REPLAY TIME: 2026-05-21 14:45:00+05:30
+
+INDEX
+{'Open': 23671.1, 'High': 23679.45, 'Low': 23671.1, 'Close': 23675.95}
+
+CALL
+{'Open': 86.3, 'High': 92.15, 'Low': 85.5, 'Close': 86.6}
+
+PUT
+{'Open': 290.15, 'High': 291.55, 'Low': 277.7, 'Close': 290.35}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 14:46:00+05:30
+
+REPLAY TIME: 2026-05-21 14:47:00+05:30
+
+REPLAY TIME: 2026-05-21 14:48:00+05:30
+
+REPLAY TIME: 2026-05-21 14:49:00+05:30
+
+REPLAY TIME: 2026-05-21 14:50:00+05:30
+
+INDEX
+{'Open': 23679.1, 'High': 23686.0, 'Low': 23678.75, 'Close': 23685.75}
+
+CALL
+{'Open': 86.95, 'High': 93.8, 'Low': 86.55, 'Close': 89.25}
+
+PUT
+{'Open': 289.75, 'High': 289.8, 'Low': 272.85, 'Close': 281.85}
+
+ANALYZING MARKET...
+
+BULLISH FVG DETECTED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:50:00+0530', tz='UTC+05:30'), 'entry_price': 23678.75, 'sl_price': 23660.5, 'target_price': 23715.25, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 68, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:40:00+0530', tz='UTC+05:30'), 'Open': 23663.7, 'High': 23667.2, 'Low': 23660.5, 'Close': 23662.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:45:00+0530', tz='UTC+05:30'), 'Open': 23671.1, 'High': 23679.45, 'Low': 23671.1, 'Close': 23675.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:50:00+0530', tz='UTC+05:30'), 'Open': 23679.1, 'High': 23686.0, 'Low': 23678.75, 'Close': 23685.75}}
+
+REPLAY TIME: 2026-05-21 14:51:00+05:30
+
+REPLAY TIME: 2026-05-21 14:52:00+05:30
+
+REPLAY TIME: 2026-05-21 14:53:00+05:30
+
+REPLAY TIME: 2026-05-21 14:54:00+05:30
+
+REPLAY TIME: 2026-05-21 14:55:00+05:30
+
+INDEX
+{'Open': 23686.8, 'High': 23690.85, 'Low': 23675.3, 'Close': 23677.4}
+
+CALL
+{'Open': 89.5, 'High': 92.5, 'Low': 86.7, 'Close': 89.15}
+
+PUT
+{'Open': 281.75, 'High': 289.0, 'Low': 273.95, 'Close': 280.9}
+
+ANALYZING MARKET...
+
+LIMIT BUY FILLED
+{'type': 'BULLISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 14:50:00+0530', tz='UTC+05:30'), 'entry_price': 23678.75, 'sl_price': 23660.5, 'target_price': 23715.25, 'expiry_candle': 5, 'status': 'ORDER_FILLED', 'order_filled': False, 'trade_taken': True, 'created_index': 68, 'candle_1': {'DateTime': Timestamp('2026-05-21 14:40:00+0530', tz='UTC+05:30'), 'Open': 23663.7, 'High': 23667.2, 'Low': 23660.5, 'Close': 23662.25}, 'candle_2': {'DateTime': Timestamp('2026-05-21 14:45:00+0530', tz='UTC+05:30'), 'Open': 23671.1, 'High': 23679.45, 'Low': 23671.1, 'Close': 23675.95}, 'candle_3': {'DateTime': Timestamp('2026-05-21 14:50:00+0530', tz='UTC+05:30'), 'Open': 23679.1, 'High': 23686.0, 'Low': 23678.75, 'Close': 23685.75}}
+
+REPLAY TIME: 2026-05-21 14:56:00+05:30
+
+REPLAY TIME: 2026-05-21 14:57:00+05:30
+
+REPLAY TIME: 2026-05-21 14:58:00+05:30
+
+REPLAY TIME: 2026-05-21 14:59:00+05:30
+
+REPLAY TIME: 2026-05-21 15:00:00+05:30
+
+INDEX
+{'Open': 23678.75, 'High': 23691.3, 'Low': 23677.95, 'Close': 23679.65}
+
+CALL
+{'Open': 89.1, 'High': 92.25, 'Low': 81.25, 'Close': 83.8}
+
+PUT
+{'Open': 279.95, 'High': 302.0, 'Low': 271.6, 'Close': 293.3}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 15:01:00+05:30
+
+REPLAY TIME: 2026-05-21 15:02:00+05:30
+
+REPLAY TIME: 2026-05-21 15:03:00+05:30
+
+REPLAY TIME: 2026-05-21 15:04:00+05:30
+
+REPLAY TIME: 2026-05-21 15:05:00+05:30
+
+INDEX
+{'Open': 23670.7, 'High': 23673.8, 'Low': 23658.9, 'Close': 23663.3}
+
+CALL
+{'Open': 84.05, 'High': 87.85, 'Low': 81.1, 'Close': 82.85}
+
+PUT
+{'Open': 292.85, 'High': 311.4, 'Low': 281.65, 'Close': 308.1}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 15:06:00+05:30
+
+REPLAY TIME: 2026-05-21 15:07:00+05:30
+
+REPLAY TIME: 2026-05-21 15:08:00+05:30
+
+REPLAY TIME: 2026-05-21 15:09:00+05:30
+
+REPLAY TIME: 2026-05-21 15:10:00+05:30
+
+INDEX
+{'Open': 23654.8, 'High': 23663.35, 'Low': 23654.15, 'Close': 23661.15}
+
+CALL
+{'Open': 82.95, 'High': 86.35, 'Low': 81.35, 'Close': 83.65}
+
+PUT
+{'Open': 307.75, 'High': 308.95, 'Low': 294.75, 'Close': 304.0}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'entry_price': 23663.35, 'sl_price': 23691.3, 'target_price': 23607.449999999997, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 15:00:00+0530', tz='UTC+05:30'), 'Open': 23678.75, 'High': 23691.3, 'Low': 23677.95, 'Close': 23679.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 15:05:00+0530', tz='UTC+05:30'), 'Open': 23670.7, 'High': 23673.8, 'Low': 23658.9, 'Close': 23663.3}, 'candle_3': {'DateTime': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'Open': 23654.8, 'High': 23663.35, 'Low': 23654.15, 'Close': 23661.15}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'entry_price': 23663.35, 'sl_price': 23691.3, 'target_price': 23607.449999999997, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 15:00:00+0530', tz='UTC+05:30'), 'Open': 23678.75, 'High': 23691.3, 'Low': 23677.95, 'Close': 23679.65}, 'candle_2': {'DateTime': Timestamp('2026-05-21 15:05:00+0530', tz='UTC+05:30'), 'Open': 23670.7, 'High': 23673.8, 'Low': 23658.9, 'Close': 23663.3}, 'candle_3': {'DateTime': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'Open': 23654.8, 'High': 23663.35, 'Low': 23654.15, 'Close': 23661.15}}
+
+REPLAY TIME: 2026-05-21 15:11:00+05:30
+
+REPLAY TIME: 2026-05-21 15:12:00+05:30
+
+REPLAY TIME: 2026-05-21 15:13:00+05:30
+
+REPLAY TIME: 2026-05-21 15:14:00+05:30
+
+REPLAY TIME: 2026-05-21 15:15:00+05:30
+
+INDEX
+{'Open': 23639.55, 'High': 23646.85, 'Low': 23632.45, 'Close': 23646.6}
+
+CALL
+{'Open': 83.8, 'High': 86.3, 'Low': 81.5, 'Close': 84.1}
+
+PUT
+{'Open': 302.95, 'High': 311.1, 'Low': 295.9, 'Close': 301.7}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 15:16:00+05:30
+
+REPLAY TIME: 2026-05-21 15:17:00+05:30
+
+REPLAY TIME: 2026-05-21 15:18:00+05:30
+
+REPLAY TIME: 2026-05-21 15:19:00+05:30
+
+REPLAY TIME: 2026-05-21 15:20:00+05:30
+
+INDEX
+{'Open': 23635.9, 'High': 23650.65, 'Low': 23635.05, 'Close': 23646.35}
+
+CALL
+{'Open': 84.15, 'High': 87.35, 'Low': 82.5, 'Close': 87.0}
+
+PUT
+{'Open': 302.4, 'High': 304.4, 'Low': 294.55, 'Close': 299.5}
+
+ANALYZING MARKET...
+
+BEARISH FVG DETECTED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 15:20:00+0530', tz='UTC+05:30'), 'entry_price': 23650.65, 'sl_price': 23663.35, 'target_price': 23625.250000000007, 'expiry_candle': 5, 'status': 'LIMIT_ORDER_PENDING', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'Open': 23654.8, 'High': 23663.35, 'Low': 23654.15, 'Close': 23661.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 15:15:00+0530', tz='UTC+05:30'), 'Open': 23639.55, 'High': 23646.85, 'Low': 23632.45, 'Close': 23646.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 15:20:00+0530', tz='UTC+05:30'), 'Open': 23635.9, 'High': 23650.65, 'Low': 23635.05, 'Close': 23646.35}}
+
+FVG EXPIRED
+{'type': 'BEARISH', 'chart_type': 'INDEX', 'created_time': Timestamp('2026-05-21 15:20:00+0530', tz='UTC+05:30'), 'entry_price': 23650.65, 'sl_price': 23663.35, 'target_price': 23625.250000000007, 'expiry_candle': 5, 'status': 'EXPIRED', 'order_filled': False, 'trade_taken': False, 'created_index': 0, 'candle_1': {'DateTime': Timestamp('2026-05-21 15:10:00+0530', tz='UTC+05:30'), 'Open': 23654.8, 'High': 23663.35, 'Low': 23654.15, 'Close': 23661.15}, 'candle_2': {'DateTime': Timestamp('2026-05-21 15:15:00+0530', tz='UTC+05:30'), 'Open': 23639.55, 'High': 23646.85, 'Low': 23632.45, 'Close': 23646.6}, 'candle_3': {'DateTime': Timestamp('2026-05-21 15:20:00+0530', tz='UTC+05:30'), 'Open': 23635.9, 'High': 23650.65, 'Low': 23635.05, 'Close': 23646.35}}
+
+REPLAY TIME: 2026-05-21 15:21:00+05:30
+
+REPLAY TIME: 2026-05-21 15:22:00+05:30
+
+REPLAY TIME: 2026-05-21 15:23:00+05:30
+
+REPLAY TIME: 2026-05-21 15:24:00+05:30
+
+REPLAY TIME: 2026-05-21 15:25:00+05:30
+
+INDEX
+{'Open': 23644.45, 'High': 23646.35, 'Low': 23636.95, 'Close': 23641.15}
+
+CALL
+{'Open': 87.0, 'High': 87.25, 'Low': 82.7, 'Close': 84.0}
+
+PUT
+{'Open': 299.9, 'High': 306.85, 'Low': 296.2, 'Close': 303.95}
+
+ANALYZING MARKET...
+
+REPLAY TIME: 2026-05-21 15:26:00+05:30
+
+REPLAY TIME: 2026-05-21 15:27:00+05:30
+
+REPLAY TIME: 2026-05-21 15:28:00+05:30
+
+REPLAY TIME: 2026-05-21 15:29:00+05:30
+
+BACKTEST FINISHED
+
+NO TRADES FOUND

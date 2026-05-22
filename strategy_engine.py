@@ -4,14 +4,20 @@ from datetime import datetime
 from order_manager import OrderManager
 import config
 import globals
+from fvg_detector import FVGDetector
+from trade_manager import TradeManager
 
 
 class StrategyEngine:
 
     def __init__(self, smart_api_object):
+        self.fvg_detector = FVGDetector()
 
         self.order_manager = OrderManager(
             smart_api_object
+        )
+        self.trade_manager = TradeManager(
+            self.order_manager
         )
 
         self.last_processed_candle = None
@@ -87,7 +93,549 @@ class StrategyEngine:
     # SIGNAL GENERATION
     # ============================================
 
-    def generate_signal(self, candle_time, candle):
+    def generate_signal(
+
+        self,
+
+        candle_time,
+
+        candle
+    ):
+
+        print("\nANALYZING MARKET...")
+
+        # ============================================
+        # GET ALL CHARTS
+        # ============================================
+
+        nifty_candles = self.get_candle_list(
+            "INDEX"
+        )
+
+        call_candles = self.get_candle_list(
+            "CALL"
+        )
+
+        put_candles = self.get_candle_list(
+            "PUT"
+        )
+
+        # ============================================
+        # NEED MINIMUM DATA
+        # ============================================
+
+        if len(nifty_candles) < 3:
+            return
+
+        if len(call_candles) < 3:
+            return
+
+        if len(put_candles) < 3:
+            return
+
+        # ============================================
+        # LATEST OPTION CANDLES
+        # ============================================
+
+        call_candle = call_candles[-1]
+
+        put_candle = put_candles[-1]
+
+        # ============================================
+        # MANAGE ACTIVE TRADE FIRST
+        # ============================================
+
+        if globals.trade_active:
+
+            if globals.current_position == "CALL":
+
+                self.trade_manager.manage_trade(
+                    call_candle
+                )
+
+            elif globals.current_position == "PUT":
+
+                self.trade_manager.manage_trade(
+                    put_candle
+                )
+
+        # ============================================
+        # DETECT NIFTY FVG
+        # ============================================
+
+        nifty_fvg = self.fvg_detector.detect_fvg(
+            nifty_candles,
+            "INDEX",
+            len(nifty_candles)
+        )
+
+        # ============================================
+        # DETECT CALL FVG
+        # ============================================
+
+        call_fvg = self.fvg_detector.detect_fvg(
+            call_candles,
+            "CALL",
+            len(call_candles)
+        )
+
+        # ============================================
+        # DETECT PUT FVG
+        # ============================================
+
+        put_fvg = self.fvg_detector.detect_fvg(
+            put_candles,
+            "PUT",
+            len(put_candles)
+        )
+
+        # ============================================
+        # CALL SETUP
+        # ============================================
+
+        if (
+
+            nifty_fvg
+
+            and
+
+            call_fvg
+
+            and
+
+            nifty_fvg["type"] == "BULLISH"
+
+            and
+
+            call_fvg["type"] == "BULLISH"
+        ):
+
+            print("\nCALL FVG SETUP CREATED")
+
+        # ============================================
+        # PUT SETUP
+        # ============================================
+
+        if (
+
+            nifty_fvg
+
+            and
+
+            put_fvg
+
+            and
+
+            nifty_fvg["type"] == "BEARISH"
+
+            and
+
+            put_fvg["type"] == "BULLISH"
+        ):
+
+            print("\nPUT FVG SETUP CREATED")
+
+        # ============================================
+        # CHECK RETEST FILLS
+        # ============================================
+
+        # filled_orders = self.fvg_detector.check_order_fills(
+        #     candle
+        # )
+
+        filled_orders = []
+
+        # ============================================
+        # CHECK INDEX FILLS
+        # ============================================
+
+        index_fills = self.fvg_detector.check_order_fills(
+            candle,
+            "INDEX"
+        )
+
+        filled_orders.extend(index_fills)
+
+        # ============================================
+        # CHECK CALL FILLS
+        # ============================================
+
+        call_fills = self.fvg_detector.check_order_fills(
+            call_candle,
+            "CALL"
+        )
+
+        filled_orders.extend(call_fills)
+
+        # ============================================
+        # CHECK PUT FILLS
+        # ============================================
+
+        put_fills = self.fvg_detector.check_order_fills(
+            put_candle,
+            "PUT"
+        )
+
+        filled_orders.extend(put_fills)
+
+        # ============================================
+        # EXECUTE FILLED SETUPS
+        # ============================================
+
+        for fvg in filled_orders:
+
+            # ============================================
+            # SKIP BEARISH OPTION FILLS
+            # ============================================
+
+            if (
+                fvg["chart_type"] in ["CALL", "PUT"]
+                and
+                fvg["type"] == "BEARISH"
+            ):
+
+                print("SKIPPING BEARISH OPTION FVG")
+
+                continue
+
+            # ============================================
+            # PREVENT MULTIPLE TRADES
+            # ============================================
+
+            if globals.trade_active:
+                continue
+
+            # ============================================
+            # CALL ENTRY
+            # ============================================
+
+            if (
+
+                fvg["chart_type"] == "CALL"
+
+                and
+
+                fvg["type"] == "BULLISH"
+            ):
+
+                print("\nCALL ENTRY TRIGGERED")
+
+                globals.current_signal = "BUY_CALL"
+
+                globals.current_position = "CALL"
+
+                globals.entry_price = call_candle["Close"]
+
+                globals.stoploss_price = (
+                    globals.entry_price * 0.90
+                )
+
+                globals.target_price = (
+                    globals.entry_price * 1.20
+                )
+
+                self.order_manager.execute_signal()
+
+                globals.trade_active = True
+
+            # ============================================
+            # PUT ENTRY
+            # ============================================
+
+            elif (
+
+                fvg["chart_type"] == "PUT"
+
+                and
+
+                fvg["type"] == "BULLISH"
+            ):
+
+                print("\nPUT ENTRY TRIGGERED")
+
+                globals.current_signal = "BUY_PUT"
+
+                globals.current_position = "PUT"
+
+                globals.entry_price = put_candle["Close"]
+
+                globals.stoploss_price = (
+                    globals.entry_price * 0.90
+                )
+
+                globals.target_price = (
+                    globals.entry_price * 1.20
+                )
+
+                self.order_manager.execute_signal()
+
+                globals.trade_active = True
+
+        # ============================================
+        # EXPIRE OLD FVGS
+        # ============================================
+
+        current_index = len(nifty_candles)
+
+        self.fvg_detector.expire_fvgs(
+            current_index
+        )
+
+    def generate_signal__(
+
+        self,
+
+        candle_time,
+
+        candle
+    ):
+
+        print("\nANALYZING MARKET...")
+
+        # ============================================
+        # GET ALL CHARTS
+        # ============================================
+
+        nifty_candles = self.get_candle_list(
+            "INDEX"
+        )
+
+        call_candles = self.get_candle_list(
+            "CALL"
+        )
+
+        put_candles = self.get_candle_list(
+            "PUT"
+        )
+
+        # ============================================
+        # NEED MINIMUM DATA
+        # ============================================
+
+        if len(nifty_candles) < 3:
+            return
+
+        if len(call_candles) < 3:
+            return
+
+        if len(put_candles) < 3:
+            return
+
+        # ============================================
+        # DETECT NIFTY FVG
+        # ============================================
+
+        nifty_fvg = self.fvg_detector.detect_fvg(
+            nifty_candles,
+            "INDEX",
+            len(nifty_candles)
+        )
+
+        # ============================================
+        # DETECT CALL FVG
+        # ============================================
+
+        call_fvg = self.fvg_detector.detect_fvg(
+            call_candles,
+            "CALL",
+            len(call_candles)
+        )
+
+        # ============================================
+        # DETECT PUT FVG
+        # ============================================
+
+        put_fvg = self.fvg_detector.detect_fvg(
+            put_candles,
+            "PUT",
+            len(put_candles)
+        )
+
+        # ============================================
+        # CALL TRADE SETUP
+        # ============================================
+
+        if (
+
+            nifty_fvg
+
+            and
+
+            call_fvg
+
+            and
+
+            nifty_fvg["type"] == "BULLISH"
+
+            and
+
+            call_fvg["type"] == "BULLISH"
+        ):
+
+            print("\nCALL FVG SETUP CREATED")
+
+        # ============================================
+        # PUT TRADE SETUP
+        # ============================================
+
+        if (
+
+            nifty_fvg
+
+            and
+
+            put_fvg
+
+            and
+
+            nifty_fvg["type"] == "BEARISH"
+
+            and
+
+            put_fvg["type"] == "BULLISH"
+        ):
+
+            print("\nPUT FVG SETUP CREATED")
+
+        # ============================================
+        # LATEST OPTION CANDLES
+        # ============================================
+
+        call_candle = call_candles[-1]
+
+        put_candle = put_candles[-1]
+
+        # ============================================
+        # RETEST CHECK
+        # ============================================
+
+        filled_orders = self.fvg_detector.check_order_fills(
+            candle
+        )
+
+        # ============================================
+        # EXECUTE TRADES
+        # ============================================
+
+        for fvg in filled_orders:
+
+            # ============================================
+            # IGNORE BEARISH OPTION FVGS
+            # ============================================
+
+            if (
+                fvg["chart_type"] in ["CALL", "PUT"]
+                and
+                fvg["type"] == "BEARISH"
+            ):
+                continue
+
+            if fvg["chart_type"] == "CALL":
+
+                # ============================================
+                # PREVENT MULTIPLE OPEN TRADES
+                # ============================================
+
+                if globals.trade_active:
+                    # return
+                    continue
+
+                print("\nCALL ENTRY TRIGGERED")
+
+                globals.current_signal = "BUY_CALL"
+
+                # ============================================
+                # OPTION ENTRY PRICE
+                # ============================================
+
+                globals.entry_price = call_candle["Close"]
+
+                # ============================================
+                # INDEX-BASED SL/TP
+                # ============================================
+
+                # globals.stoploss_price = fvg["sl_price"]
+                globals.stoploss_price = (
+                    globals.entry_price * 0.90
+                )
+
+                # globals.target_price = fvg["target_price"]
+                globals.target_price = (
+                    globals.entry_price * 1.20
+                )
+
+                self.order_manager.execute_signal()
+
+                globals.trade_active = True
+
+            elif fvg["chart_type"] == "PUT":
+                # ============================================
+                # PREVENT MULTIPLE OPEN TRADES
+                # ============================================
+
+                if globals.trade_active:
+                    # return
+                    continue
+
+                print("\nPUT ENTRY TRIGGERED")
+
+                globals.current_signal = "BUY_PUT"
+
+                # ============================================
+                # OPTION ENTRY PRICE
+                # ============================================
+
+                globals.entry_price = put_candle["Close"]
+
+                # ============================================
+                # INDEX-BASED SL/TP
+                # ============================================
+
+                # globals.stoploss_price = fvg["sl_price"]
+
+                globals.stoploss_price = (
+                    globals.entry_price * 0.90
+                )
+
+                # globals.target_price = fvg["target_price"]
+                globals.target_price = (
+                    globals.entry_price * 1.20
+                )
+
+                self.order_manager.execute_signal()
+
+                globals.trade_active = True
+
+        if globals.trade_active:
+
+            return
+
+        # ============================================
+        # OPTION-BASED TRADE MANAGEMENT
+        # ============================================
+
+        if globals.current_position == "CALL":
+
+            self.trade_manager.manage_trade(
+                call_candle
+            )
+
+        elif globals.current_position == "PUT":
+
+            self.trade_manager.manage_trade(
+                put_candle
+            )
+        # ============================================
+        # EXPIRE OLD FVGS
+        # ============================================
+
+        current_index = len(nifty_candles)
+
+        self.fvg_detector.expire_fvgs(
+            current_index
+        )
+
+    def generate_signal_(self, candle_time, candle):
 
         open_price = candle["Open"]
 
@@ -151,3 +699,43 @@ class StrategyEngine:
 
         print("CURRENT SIGNAL:", globals.current_signal)
         self.order_manager.execute_signal()
+
+    # ============================================
+    # CONVERT CANDLE DICT
+    # ============================================
+
+    def get_candle_list(
+
+        self,
+
+        chart_type
+    ):
+
+        candle_dict = globals.minute_candles[
+            chart_type
+        ]
+
+        candle_keys = sorted(
+            candle_dict.keys()
+        )
+
+        candles = []
+
+        for key in candle_keys:
+
+            candle = candle_dict[key]
+
+            candles.append({
+
+                "DateTime": key,
+
+                "Open": candle["Open"],
+
+                "High": candle["High"],
+
+                "Low": candle["Low"],
+
+                "Close": candle["Close"]
+            })
+
+        return candles
